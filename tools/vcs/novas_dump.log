@@ -1,0 +1,460 @@
+#######################################################################################
+# log primitive debug message of FSDB dumping                                         #
+# This is for R&D to analyze when there are issues happening when FSDB dump           #
+#######################################################################################
+ANF: vcsd_get_serial_mode_status('/home/danielle.figueiredo/backend/tools/vcs/simv: undefined symbol: vcsd_get_serial_mode_status')
+ANF: vcsd_enable_sva_success_callback('/home/danielle.figueiredo/backend/tools/vcs/simv: undefined symbol: vcsd_enable_sva_success_callback')
+ANF: vcsd_disable_sva_success_callback('/home/danielle.figueiredo/backend/tools/vcs/simv: undefined symbol: vcsd_disable_sva_success_callback')
+ANF: vcsd_get_power_scope_name('/home/danielle.figueiredo/backend/tools/vcs/simv: undefined symbol: vcsd_get_power_scope_name')
+ANF: vcsd_dump_var_vpdg('/home/danielle.figueiredo/backend/tools/vcs/simv: undefined symbol: vcsd_dump_var_vpdg')
+ANF: vcsd_begin_no_value_var_info('/home/danielle.figueiredo/backend/tools/vcs/simv: undefined symbol: vcsd_begin_no_value_var_info')
+ANF: vcsd_end_no_value_var_info('/home/danielle.figueiredo/backend/tools/vcs/simv: undefined symbol: vcsd_end_no_value_var_info')
+ANF: vcsd_remove_xprop_merge_mode_callback('/home/danielle.figueiredo/backend/tools/vcs/simv: undefined symbol: vcsd_remove_xprop_merge_mode_callback')
+ANF: vhpi_get_cb_info('/home/danielle.figueiredo/backend/tools/vcs/simv: undefined symbol: vhpi_get_cb_info')
+ANF: vhpi_free_handle('/home/danielle.figueiredo/backend/tools/vcs/simv: undefined symbol: vhpi_free_handle')
+ANF: vhpi_fetch_vcsd_handle('/home/danielle.figueiredo/backend/tools/vcs/simv: undefined symbol: vhpi_fetch_vcsd_handle')
+ANF: vhpi_fetch_vpi_handle('/home/danielle.figueiredo/backend/tools/vcs/simv: undefined symbol: vhpi_fetch_vpi_handle')
+ANF: vhpi_has_verilog_parent('/home/danielle.figueiredo/backend/tools/vcs/simv: undefined symbol: vhpi_has_verilog_parent')
+ANF: vhpi_is_verilog_scope('/home/danielle.figueiredo/backend/tools/vcs/simv: undefined symbol: vhpi_is_verilog_scope')
+ANF: scsd_xprop_is_enabled('/home/danielle.figueiredo/backend/tools/vcs/simv: undefined symbol: scsd_xprop_is_enabled')
+ANF: scsd_xprop_sig_is_promoted('/home/danielle.figueiredo/backend/tools/vcs/simv: undefined symbol: scsd_xprop_sig_is_promoted')
+ANF: scsd_xprop_int_xvalue('/home/danielle.figueiredo/backend/tools/vcs/simv: undefined symbol: scsd_xprop_int_xvalue')
+ANF: scsd_xprop_bool_xvalue('/home/danielle.figueiredo/backend/tools/vcs/simv: undefined symbol: scsd_xprop_bool_xvalue')
+ANF: scsd_xprop_enum_xvalue('/home/danielle.figueiredo/backend/tools/vcs/simv: undefined symbol: scsd_xprop_enum_xvalue')
+ANF: scsd_xprop_register_merge_mode_cb('/home/danielle.figueiredo/backend/tools/vcs/simv: undefined symbol: scsd_xprop_register_merge_mode_cb')
+ANF: scsd_xprop_delete_merge_mode_cb('/home/danielle.figueiredo/backend/tools/vcs/simv: undefined symbol: scsd_xprop_delete_merge_mode_cb')
+ANF: scsd_xprop_get_merge_mode('/home/danielle.figueiredo/backend/tools/vcs/simv: undefined symbol: scsd_xprop_get_merge_mode')
+ANF: scsd_thread_get_info('/home/danielle.figueiredo/backend/tools/vcs/simv: undefined symbol: scsd_thread_get_info')
+ANF: scsd_thread_vc_init('/home/danielle.figueiredo/backend/tools/vcs/simv: undefined symbol: scsd_thread_vc_init')
+ANF: scsd_master_set_delta_sync_cbk('/home/danielle.figueiredo/backend/tools/vcs/simv: undefined symbol: scsd_master_set_delta_sync_cbk')
+ANF: scsd_fgp_get_fsdb_cores('/home/danielle.figueiredo/backend/tools/vcs/simv: undefined symbol: scsd_fgp_get_fsdb_cores')
+ANF: scsd_fgp_get_is_cpu_affinity_disabled('/home/danielle.figueiredo/backend/tools/vcs/simv: undefined symbol: scsd_fgp_get_is_cpu_affinity_disabled')
+ANF: vdi_dbg_set_client_control('/home/danielle.figueiredo/backend/tools/vcs/simv: undefined symbol: vdi_dbg_set_client_control')
+ANF: vhdi_dt_get_type('/home/danielle.figueiredo/backend/tools/vcs/simv: undefined symbol: vhdi_dt_get_type')
+ANF: vhdi_dt_get_key('/home/danielle.figueiredo/backend/tools/vcs/simv: undefined symbol: vhdi_dt_get_key')
+ANF: vhdi_dt_get_vhdl_enum_info('/home/danielle.figueiredo/backend/tools/vcs/simv: undefined symbol: vhdi_dt_get_vhdl_enum_info')
+ANF: vhdi_dt_get_vhdl_physical_info('/home/danielle.figueiredo/backend/tools/vcs/simv: undefined symbol: vhdi_dt_get_vhdl_physical_info')
+ANF: vhdi_dt_get_vhdl_array_info('/home/danielle.figueiredo/backend/tools/vcs/simv: undefined symbol: vhdi_dt_get_vhdl_array_info')
+ANF: vhdi_dt_get_vhdl_record_info('/home/danielle.figueiredo/backend/tools/vcs/simv: undefined symbol: vhdi_dt_get_vhdl_record_info')
+ANF: vhdi_dt_get_vhdl_integer_range_info('/home/danielle.figueiredo/backend/tools/vcs/simv: undefined symbol: vhdi_dt_get_vhdl_integer_range_info')
+ANF: vhdi_def_traverse_module('/home/danielle.figueiredo/backend/tools/vcs/simv: undefined symbol: vhdi_def_traverse_module')
+ANF: vhdi_def_traverse_scope('/home/danielle.figueiredo/backend/tools/vcs/simv: undefined symbol: vhdi_def_traverse_scope')
+ANF: vhdi_def_traverse_variable('/home/danielle.figueiredo/backend/tools/vcs/simv: undefined symbol: vhdi_def_traverse_variable')
+ANF: vhdi_def_get_module_id_by_vhpi('/home/danielle.figueiredo/backend/tools/vcs/simv: undefined symbol: vhdi_def_get_module_id_by_vhpi')
+ANF: vhdi_def_get_handle_by_module_id('/home/danielle.figueiredo/backend/tools/vcs/simv: undefined symbol: vhdi_def_get_handle_by_module_id')
+ANF: vhdi_def_get_variable_info_by_vhpi('/home/danielle.figueiredo/backend/tools/vcs/simv: undefined symbol: vhdi_def_get_variable_info_by_vhpi')
+ANF: vhdi_def_free('/home/danielle.figueiredo/backend/tools/vcs/simv: undefined symbol: vhdi_def_free')
+ANF: vhdi_ist_traverse_scope('/home/danielle.figueiredo/backend/tools/vcs/simv: undefined symbol: vhdi_ist_traverse_scope')
+ANF: vhdi_ist_traverse_variable('/home/danielle.figueiredo/backend/tools/vcs/simv: undefined symbol: vhdi_ist_traverse_variable')
+ANF: vhdi_ist_convert_by_vhpi('/home/danielle.figueiredo/backend/tools/vcs/simv: undefined symbol: vhdi_ist_convert_by_vhpi')
+ANF: vhdi_ist_clone('/home/danielle.figueiredo/backend/tools/vcs/simv: undefined symbol: vhdi_ist_clone')
+ANF: vhdi_ist_free('/home/danielle.figueiredo/backend/tools/vcs/simv: undefined symbol: vhdi_ist_free')
+ANF: vhdi_ist_hash_key('/home/danielle.figueiredo/backend/tools/vcs/simv: undefined symbol: vhdi_ist_hash_key')
+ANF: vhdi_ist_compare('/home/danielle.figueiredo/backend/tools/vcs/simv: undefined symbol: vhdi_ist_compare')
+ANF: vhdi_ist_get_value_addr('/home/danielle.figueiredo/backend/tools/vcs/simv: undefined symbol: vhdi_ist_get_value_addr')
+ANF: vhdi_set_scsd_callback('/home/danielle.figueiredo/backend/tools/vcs/simv: undefined symbol: vhdi_set_scsd_callback')
+ANF: vhdi_cbk_set_force_callback('/home/danielle.figueiredo/backend/tools/vcs/simv: undefined symbol: vhdi_cbk_set_force_callback')
+ANF: vhdi_trigger_init_force('/home/danielle.figueiredo/backend/tools/vcs/simv: undefined symbol: vhdi_trigger_init_force')
+ANF: vhdi_ist_check_scsd_callback('/home/danielle.figueiredo/backend/tools/vcs/simv: undefined symbol: vhdi_ist_check_scsd_callback')
+ANF: vhdi_ist_add_scsd_callback('/home/danielle.figueiredo/backend/tools/vcs/simv: undefined symbol: vhdi_ist_add_scsd_callback')
+ANF: vhdi_ist_remove_scsd_callback('/home/danielle.figueiredo/backend/tools/vcs/simv: undefined symbol: vhdi_ist_remove_scsd_callback')
+ANF: vhdi_ist_get_scsd_user_data('/home/danielle.figueiredo/backend/tools/vcs/simv: undefined symbol: vhdi_ist_get_scsd_user_data')
+ANF: vhdi_add_time_change_callback('/home/danielle.figueiredo/backend/tools/vcs/simv: undefined symbol: vhdi_add_time_change_callback')
+ANF: vhdi_get_real_value_by_value_addr('/home/danielle.figueiredo/backend/tools/vcs/simv: undefined symbol: vhdi_get_real_value_by_value_addr')
+ANF: vhdi_get_64_value_by_value_addr('/home/danielle.figueiredo/backend/tools/vcs/simv: undefined symbol: vhdi_get_64_value_by_value_addr')
+ANF: vhdi_xprop_inst_is_promoted('/home/danielle.figueiredo/backend/tools/vcs/simv: undefined symbol: vhdi_xprop_inst_is_promoted')
+ANF: vdi_ist_convert_by_vhdi('/home/danielle.figueiredo/backend/tools/vcs/simv: undefined symbol: vdi_ist_convert_by_vhdi')
+ANF: vhdi_ist_get_module_id('/home/danielle.figueiredo/backend/tools/vcs/simv: undefined symbol: vhdi_ist_get_module_id')
+ANF: vhdi_refine_foreign_scope_type('/home/danielle.figueiredo/backend/tools/vcs/simv: undefined symbol: vhdi_refine_foreign_scope_type')
+ANF: vhdi_flush_callback('/home/danielle.figueiredo/backend/tools/vcs/simv: undefined symbol: vhdi_flush_callback')
+ANF: vhdi_set_orig_name('/home/danielle.figueiredo/backend/tools/vcs/simv: undefined symbol: vhdi_set_orig_name')
+ANF: vhdi_set_dump_pt('/home/danielle.figueiredo/backend/tools/vcs/simv: undefined symbol: vhdi_set_dump_pt')
+ANF: vhdi_set_int_subtype('/home/danielle.figueiredo/backend/tools/vcs/simv: undefined symbol: vhdi_set_int_subtype')
+ANF: vhdi_set_fixed_point('/home/danielle.figueiredo/backend/tools/vcs/simv: undefined symbol: vhdi_set_fixed_point')
+ANF: vhdi_get_fsdb_option('/home/danielle.figueiredo/backend/tools/vcs/simv: undefined symbol: vhdi_get_fsdb_option')
+ANF: vhdi_fgp_get_mode('/home/danielle.figueiredo/backend/tools/vcs/simv: undefined symbol: vhdi_fgp_get_mode')
+ANF: vhdi_node_register_composite_var('/home/danielle.figueiredo/backend/tools/vcs/simv: undefined symbol: vhdi_node_register_composite_var')
+ANF: vhdi_node_analysis('/home/danielle.figueiredo/backend/tools/vcs/simv: undefined symbol: vhdi_node_analysis')
+ANF: vhdi_node_id('/home/danielle.figueiredo/backend/tools/vcs/simv: undefined symbol: vhdi_node_id')
+ANF: vhdi_node_ist_check_scsd_callback('/home/danielle.figueiredo/backend/tools/vcs/simv: undefined symbol: vhdi_node_ist_check_scsd_callback')
+ANF: vhdi_node_ist_add_scsd_callback('/home/danielle.figueiredo/backend/tools/vcs/simv: undefined symbol: vhdi_node_ist_add_scsd_callback')
+ANF: vhdi_node_ist_get_value_addr('/home/danielle.figueiredo/backend/tools/vcs/simv: undefined symbol: vhdi_node_ist_get_value_addr')
+ANF: vhdi_enc_def_traverse_module('/home/danielle.figueiredo/backend/tools/vcs/simv: undefined symbol: vhdi_enc_def_traverse_module')
+ANF: vhdi_enc_def_traverse_scope('/home/danielle.figueiredo/backend/tools/vcs/simv: undefined symbol: vhdi_enc_def_traverse_scope')
+ANF: vhdi_enc_def_traverse_variable('/home/danielle.figueiredo/backend/tools/vcs/simv: undefined symbol: vhdi_enc_def_traverse_variable')
+ANF: vhdi_enc_ist_traverse_scope('/home/danielle.figueiredo/backend/tools/vcs/simv: undefined symbol: vhdi_enc_ist_traverse_scope')
+ANF: vhdi_enc_ist_traverse_variable('/home/danielle.figueiredo/backend/tools/vcs/simv: undefined symbol: vhdi_enc_ist_traverse_variable')
+ANF: vhdi_enc_ist_get_module_id('/home/danielle.figueiredo/backend/tools/vcs/simv: undefined symbol: vhdi_enc_ist_get_module_id')
+ANF: vhdi_enc_def_get_handle_by_module_id('/home/danielle.figueiredo/backend/tools/vcs/simv: undefined symbol: vhdi_enc_def_get_handle_by_module_id')
+VCS compile option:
+ option[0]: /home/danielle.figueiredo/backend/tools/vcs/simv
+ option[1]: -reportstats
+ option[2]: -sml=verdi
+ option[3]: +UVM_VERDI_TRACE=UVM_AWARE
+ option[4]: +fsdb+gate=off
+ option[5]: -ucli2Proc
+ option[6]: -ucli
+ option[7]: -l
+ option[8]: /home/danielle.figueiredo/backend/tools/vcs/verdiLog/sim.log
+ option[9]: /Tools/synopsys/vcs/X-2025.06-SP2/linux64/bin/vcs1fe
+ option[10]: -Mcc=gcc
+ option[11]: -Mcplusplus=g++
+ option[12]: -Masflags=
+ option[13]: -Mcfl= -pipe -fPIC -O -I/Tools/synopsys/vcs/X-2025.06-SP2/include 
+ option[14]: -Mxllcflags=
+ option[15]: -Mxcflags= -pipe -fPIC -I/Tools/synopsys/vcs/X-2025.06-SP2/include
+ option[16]: -Mldflags= -rdynamic 
+ option[17]: -Mout=simv
+ option[18]: -Mamsrun=
+ option[19]: -Mvcsaceobjs=
+ option[20]: -Mobjects= /Tools/synopsys/vcs/X-2025.06-SP2/linux64/lib/libvirsim.so /Tools/synopsys/vcs/X-2025.06-SP2/linux64/lib/liberrorinf.so /Tools/synopsys/vcs/X-2025.06-SP2/linux64/lib/libsnpsmalloc.so /Tools/synopsys/vcs/X-2025.06-SP2/linux64/lib/libvfs.so 
+ option[21]: -Mexternalobj=
+ option[22]: -Msaverestoreobj=/Tools/synopsys/vcs/X-2025.06-SP2/linux64/lib/vcs_save_restore_new.o
+ option[23]: -Mcrt0=
+ option[24]: -Mcrtn=
+ option[25]: -Mcsrc=
+ option[26]: -Msyslibs=/Tools/synopsys/verdi/X-2025.06-SP2/share/PLI/VCS/LINUX64/pli.a -ldl 
+ option[27]: -Xvcs_run_simv=1
+ option[28]: -full64
+ option[29]: -debug_access+all
+ option[30]: +vpi
+ option[31]: +vcsd1
+ option[32]: +itf+/Tools/synopsys/vcs/X-2025.06-SP2/linux64/lib/vcsdp_lite.tab
+ option[33]: -kdb
+ option[34]: -Xufe=2steps
+ option[35]: -gui
+ option[36]: -top
+ option[37]: tb_top
+ option[38]: -o
+ option[39]: simv
+ option[40]: -Xhdlxmropt
+ option[41]: -picarchive
+ option[42]: -ucli
+ option[43]: -P
+ option[44]: /Tools/synopsys/verdi/X-2025.06-SP2/share/PLI/VCS/LINUX64/verdi.tab
+ option[45]: -fsdb
+ option[46]: -sverilog
+ option[47]: -gen_obj
+ option[48]: -Xfile_begin_f=../../rtl/cv32e40p_manifest.flist
+ option[49]: /home/danielle.figueiredo/backend/rtl/tb_top.sv
+ option[50]: +incdir+/home/danielle.figueiredo/backend/rtl/include
+ option[51]: +incdir+/home/danielle.figueiredo/backend/rtl/bhv
+ option[52]: +incdir+/home/danielle.figueiredo/backend/rtl/bhv/include
+ option[53]: +incdir+/home/danielle.figueiredo/backend/rtl/../sva
+ option[54]: -Xfile_end
+ option[55]: -load
+ option[56]: /Tools/synopsys/verdi/X-2025.06-SP2/share/PLI/VCS/LINUX64/libnovas.so:FSDBDumpCmd
+ option[57]: nusym_mode
+Chronologic Simulation VCS Release X-2025.06-SP2_Full64
+Linux 4.18.0-553.132.1.el8_10.x86_64 #1 SMP Thu Jun 11 14:27:43 UTC 2026 x86_64
+CPU cores: 64
+Limit information:
+======================================
+cputime		unlimited
+filesize		unlimited
+datasize		unlimited
+stacksize		8193 kbytes
+coredumpsize		0 kbytes
+memoryuse		unlimited
+vmemoryuse		unlimited
+descriptors		1024
+memorylocked		64 kbytes
+maxproc		1540379
+======================================
+(Special)Runtime environment variables:
+
+Runtime environment variables:
+UVM_HOME=/Tools/synopsys/vcs/X-2025.06-SP2/etc/uvm
+LC_ALL=C
+LD_LIBRARY_PATH=
+LS_COLORS=rs=0:di=38;5;33:ln=38;5;51:mh=00:pi=40;38;5;11:so=38;5;13:do=38;5;5:bd=48;5;232;38;5;11:cd=48;5;232;38;5;3:or=48;5;232;38;5;9:mi=01;05;37;41:su=48;5;196;38;5;15:sg=48;5;11;38;5;16:ca=48;5;196;38;5;226:tw=48;5;10;38;5;16:ow=48;5;10;38;5;21:st=48;5;21;38;5;15:ex=38;5;40:*.tar=38;5;9:*.tgz=38;5;9:*.arc=38;5;9:*.arj=38;5;9:*.taz=38;5;9:*.lha=38;5;9:*.lz4=38;5;9:*.lzh=38;5;9:*.lzma=38;5;9:*.tlz=38;5;9:*.txz=38;5;9:*.tzo=38;5;9:*.t7z=38;5;9:*.zip=38;5;9:*.z=38;5;9:*.dz=38;5;9:*.gz=38;5;9:*.lrz=38;5;9:*.lz=38;5;9:*.lzo=38;5;9:*.xz=38;5;9:*.zst=38;5;9:*.tzst=38;5;9:*.bz2=38;5;9:*.bz=38;5;9:*.tbz=38;5;9:*.tbz2=38;5;9:*.tz=38;5;9:*.deb=38;5;9:*.rpm=38;5;9:*.jar=38;5;9:*.war=38;5;9:*.ear=38;5;9:*.sar=38;5;9:*.rar=38;5;9:*.alz=38;5;9:*.ace=38;5;9:*.zoo=38;5;9:*.cpio=38;5;9:*.7z=38;5;9:*.rz=38;5;9:*.cab=38;5;9:*.wim=38;5;9:*.swm=38;5;9:*.dwm=38;5;9:*.esd=38;5;9:*.jpg=38;5;13:*.jpeg=38;5;13:*.mjpg=38;5;13:*.mjpeg=38;5;13:*.gif=38;5;13:*.bmp=38;5;13:*.pbm=38;5;13:*.pgm=38;5;13:*.ppm=38;5;13:*.tga=38;5;13:*.xbm=38;5;13:*.xpm=38;5;13:*.tif=38;5;13:*.tiff=38;5;13:*.png=38;5;13:*.svg=38;5;13:*.svgz=38;5;13:*.mng=38;5;13:*.pcx=38;5;13:*.mov=38;5;13:*.mpg=38;5;13:*.mpeg=38;5;13:*.m2v=38;5;13:*.mkv=38;5;13:*.webm=38;5;13:*.ogm=38;5;13:*.mp4=38;5;13:*.m4v=38;5;13:*.mp4v=38;5;13:*.vob=38;5;13:*.qt=38;5;13:*.nuv=38;5;13:*.wmv=38;5;13:*.asf=38;5;13:*.rm=38;5;13:*.rmvb=38;5;13:*.flc=38;5;13:*.avi=38;5;13:*.fli=38;5;13:*.flv=38;5;13:*.gl=38;5;13:*.dl=38;5;13:*.xcf=38;5;13:*.xwd=38;5;13:*.yuv=38;5;13:*.cgm=38;5;13:*.emf=38;5;13:*.ogv=38;5;13:*.ogx=38;5;13:*.aac=38;5;45:*.au=38;5;45:*.flac=38;5;45:*.m4a=38;5;45:*.mid=38;5;45:*.midi=38;5;45:*.mka=38;5;45:*.mp3=38;5;45:*.mpc=38;5;45:*.ogg=38;5;45:*.ra=38;5;45:*.wav=38;5;45:*.oga=38;5;45:*.opus=38;5;45:*.spx=38;5;45:*.xspf=38;5;45:
+PULSE_CLIENTCONFIG=/home/danielle.figueiredo/.x2go/C-danielle.figueiredo-1212-1792775557_stDXFCE_dp32/.pulse-client.conf
+SYS_INST_DIR=/Tools/synopsys/verdi/X-2025.06-SP2
+SSH_CONNECTION=192.168.130.223 52736 192.168.13.68 22
+DESIGN_RTL_DIR=/home/danielle.figueiredo/backend/rtl
+X2GO_AGENT_PID=2474454
+MODULES_RUN_QUARANTINE=LD_LIBRARY_PATH LD_PRELOAD
+LANG=C
+QT_GRAPHICSSYSTEM=native
+HISTCONTROL=ignoredups
+DISPLAY=:1212.0
+HOSTNAME=srv-microeletronica2
+VCS_STACK_EXEC=true
+HSP_HOME=/Tools/synopsys/hspice/X-2025.06-SP2-2/hspice
+PRIMEWAVERELIABILITY_HOMEDIR=/Tools/synopsys/primewavereliability/X-2025.06-SP2-2
+COLORTERM=truecolor
+TESTMAX_HOMEDIR=/Tools/synopsys/testmax/X-2025.06-SP2
+SNPSLMD_LICENSE_FILE=27020@melicense.embedded.ufcg.edu.br
+KDEDIRS=/usr
+SYN_HOMEDIR=/Tools/synopsys/syn/X-2025.06-SP2
+SSH_AUTH_SOCK=/tmp/ssh-EG9XOx8oIloh/agent.2475301
+which_declare=declare -f
+CUSTOM_HOMEDIR=/Tools/synopsys/customcompiler/X-2025.06-SP2-2
+XDG_SESSION_ID=5245
+NOVAS_SYNC_MOTIF_DISP=
+MODULES_CMD=/usr/share/Modules/libexec/modulecmd.tcl
+USER=danielle.figueiredo
+STARRC_HOMEDIR=/Tools/synopsys/starrc/X-2025.06-SP3
+MILK_HOME=/Tools/synopsys/mw/X-2025.06
+PRIMESIM_HOMEDIR=/Tools/synopsys/primesim/X-2025.06-SP2-3
+EXECMAN_HOMEDIR=/Tools/synopsys/execman/X-2025.06-SP2/VMS
+VCS_EXEC_DONE=1
+SYNOPSYS_LC_ROOT=/Tools/synopsys/lc/X-2025.06-SP2
+SAED90_PDK=/Tools/PDK/SAED90/PDK_Analog
+SELINUX_ROLE_REQUESTED=
+PRIMELIB_HOMEDIR=/Tools/synopsys/primelib/X-2025.06-SP2
+PWD=/home/danielle.figueiredo/backend/tools/vcs
+FM_HOME=/Tools/synopsys/fm/X-2025.06-SP3
+SSH_ASKPASS=/usr/libexec/openssh/gnome-ssh-askpass
+HOME=/home/danielle.figueiredo
+SSH_AGENT_PID=2475408
+SSH_CLIENT=192.168.130.223 52736 22
+VCS_PATHMAP_PRELOAD_DONE=1
+XNLSPATH=/Tools/synopsys/verdi/X-2025.06-SP2/etc/access/nls
+SELINUX_LEVEL_REQUESTED=
+XSESSION_EXEC=xfce4-session
+XDG_DATA_DIRS=/home/danielle.figueiredo/.local/share/flatpak/exports/share:/var/lib/flatpak/exports/share:/usr/local/share:/usr/share
+QT_VERDI_ENABLE_ICON_MEM_FIX=1
+VERDI_QT5=1
+SPS_XFONT_PATH=/Tools/synopsys/verdi/X-2025.06-SP2/XFont
+LOADEDMODULES=
+ICVALIDATOR_HOME=/Tools/synopsys/icvalidator/X-2025.06-SP2
+VC_STATIC_HOME=/Tools/synopsys/vc_static/X-2025.06-SP2
+MAIL=/var/spool/mail/danielle.figueiredo
+SYNOPSYS=/Tools/synopsys
+ICC2_HOME=/Tools/synopsys/icc2/X-2025.06-SP2
+LD_NOVERSION=1
+QT_PLUGIN_PATH=/Tools/synopsys/verdi/X-2025.06-SP2/platform/LINUXAMD64/lib/Qt5/plugins
+VTE_VERSION=5204
+SHELL=/bin/bash
+TERM=xterm-256color
+XA_HOMEDIR=/Tools/synopsys/xa/X-2025.06-SP2
+XMODIFIERS=@im=none
+FPGA_HOMEDIR=/Tools/synopsys/fpga/W-2025.03
+LM_LICENSE_FILE=27020@melicense.embedded.ufcg.edu.br
+PPRTL_HOMEDIR=/Tools/synopsys/pprtl/X-2025.06-SP2
+ICV_HOME_DIR=/Tools/synopsys/icvalidator/X-2025.06-SP2
+IDENTIFY_HOMEDIR=/Tools/synopsys/identify/W-2025.03
+X2GO_SESSION=danielle.figueiredo-1212-1792775557_stDXFCE_dp32
+SELINUX_USE_CURRENT_RANGE=
+VERDI_HOME=/Tools/synopsys/verdi/X-2025.06-SP2
+SHLVL=6
+WV_HOMEDIR=/Tools/synopsys/wv/X-2025.06-SP2
+MANPATH=:
+SPS_FONT_PATH=/Tools/synopsys/verdi/X-2025.06-SP2/font
+WINDOWID=41943042
+PRIMETIME_HOMEDIR=/Tools/synopsys/prime/X-2025.06-SP2
+PRIMESIM_HOME=/Tools/synopsys/primesim/X-2025.06-SP2-3
+MODULEPATH=/etc/scl/modulefiles:/etc/scl/modulefiles:/etc/scl/modulefiles:/etc/scl/modulefiles:/etc/scl/modulefiles:/etc/scl/modulefiles:/usr/share/Modules/modulefiles:/etc/modulefiles:/usr/share/modulefiles
+VERDI_ORIGNAL_LD_LIBRARY_PATH=
+LOGNAME=danielle.figueiredo
+DBUS_SESSION_BUS_ADDRESS=unix:abstract=/tmp/dbus-XlxdMzR74j,guid=fc48fad04648e3472f9951746adb9597
+SPS_RGB_PATH=/Tools/synopsys/verdi/X-2025.06-SP2/etc/rgb
+XDG_RUNTIME_DIR=/run/user/1042
+XAUTHORITY=/home/danielle.figueiredo/.Xauthority
+MODULEPATH_modshare=/usr/share/Modules/modulefiles:2:/etc/modulefiles:2:/usr/share/modulefiles:2
+SAED32_28_PDK=/Tools/PDK/SAED32/PDK_Analog
+MALLOC_ARENA_MAX=1
+PATH=/Tools/PDK/SAED90/PDK_Analog/scripts:/Tools/PDK/SAED32/PDK_Analog/scripts:/Tools/synopsys/primewavereliability/X-2025.06-SP2-2/bin:/Tools/synopsys/xa/X-2025.06-SP2/bin:/Tools/synopsys/wv/X-2025.06-SP2/bin:/Tools/synopsys/testmax/X-2025.06-SP2/bin:/Tools/synopsys/spyglass/X-2025.06-SP2/SPYGLASS_HOME/bin:/Tools/synopsys/identify/W-2025.03/bin:/Tools/synopsys/fpga/W-2025.03/bin:/Tools/synopsys/execman/X-2025.06-SP2/VMS/bin:/Tools/synopsys/pprtl/X-2025.06-SP2/bin:/Tools/synopsys/primelib/X-2025.06-SP2/bin:/Tools/synopsys/vc_static/X-2025.06-SP2/bin:/Tools/synopsys/hspice/X-2025.06-SP2-2/hspice/bin:/Tools/synopsys/lc/X-2025.06-SP2/bin:/Tools/synopsys/fm/X-2025.06-SP3/bin:/Tools/synopsys/verdi/X-2025.06-SP2/bin:/Tools/synopsys/vcs/X-2025.06-SP2/bin:/Tools/synopsys/syn/X-2025.06-SP2/bin:/Tools/synopsys/fusioncompiler/X-2025.06-SP3/bin:/Tools/synopsys/customcompiler/X-2025.06-SP2-2/bin:/Tools/synopsys/starrc/X-2025.06-SP3/bin:/Tools/synopsys/prime/X-2025.06-SP2/bin:/Tools/synopsys/primesim/X-2025.06-SP2-3/bin:/Tools/synopsys/mw/X-2025.06/bin:/Tools/synopsys/icvalidator/X-2025.06-SP2/bin:/Tools/synopsys/icc2/X-2025.06-SP2/bin:/home/danielle.figueiredo/.local/bin:/home/danielle.figueiredo/bin:/usr/share/Modules/bin:/usr/local/bin:/usr/bin:/usr/local/sbin:/usr/sbin
+VCS_HOME=/Tools/synopsys/vcs/X-2025.06-SP2
+DEBUGINFOD_URLS=https://debuginfod.centos.org/ 
+MODULESHOME=/usr/share/Modules
+HISTSIZE=1000
+FUSION_HOMEDIR=/Tools/synopsys/fusioncompiler/X-2025.06-SP3
+SYS_PROG_NAME=verdi
+SPYGLASS_HOME=/Tools/synopsys/spyglass/X-2025.06-SP2/SPYGLASS_HOME
+NOVASHLPPATH=/Tools/synopsys/verdi/X-2025.06-SP2/doc
+LESSOPEN=||/usr/bin/lesspipe.sh %s
+STARTUP=/usr/bin/env LD_LIBRARY_PATH= xfce4-session
+LC_HOME=/Tools/synopsys/lc/X-2025.06-SP2
+BASH_FUNC_which%%=() {  ( alias;
+ eval ${which_declare} ) | /usr/bin/which --tty-only --read-alias --read-functions --show-tilde --show-dot $@
+}
+BASH_FUNC_module%%=() {  _module_raw "$@" 2>&1
+}
+BASH_FUNC__module_raw%%=() {  unset _mlshdbg;
+ if [ "${MODULES_SILENT_SHELL_DEBUG:-0}" = '1' ]; then
+ case "$-" in 
+ *v*x*)
+ set +vx;
+ _mlshdbg='vx'
+ ;;
+ *v*)
+ set +v;
+ _mlshdbg='v'
+ ;;
+ *x*)
+ set +x;
+ _mlshdbg='x'
+ ;;
+ *)
+ _mlshdbg=''
+ ;;
+ esac;
+ fi;
+ unset _mlre _mlIFS;
+ if [ -n "${IFS+x}" ]; then
+ _mlIFS=$IFS;
+ fi;
+ IFS=' ';
+ for _mlv in ${MODULES_RUN_QUARANTINE:-};
+ do
+ if [ "${_mlv}" = "${_mlv##*[!A-Za-z0-9_]}" -a "${_mlv}" = "${_mlv#[0-9]}" ]; then
+ if [ -n "`eval 'echo ${'$_mlv'+x}'`" ]; then
+ _mlre="${_mlre:-}${_mlv}_modquar='`eval 'echo ${'$_mlv'}'`' ";
+ fi;
+ _mlrv="MODULES_RUNENV_${_mlv}";
+ _mlre="${_mlre:-}${_mlv}='`eval 'echo ${'$_mlrv':-}'`' ";
+ fi;
+ done;
+ if [ -n "${_mlre:-}" ]; then
+ eval `eval ${_mlre} /usr/bin/tclsh /usr/share/Modules/libexec/modulecmd.tcl bash '"$@"'`;
+ else
+ eval `/usr/bin/tclsh /usr/share/Modules/libexec/modulecmd.tcl bash "$@"`;
+ fi;
+ _mlstatus=$?;
+ if [ -n "${_mlIFS+x}" ]; then
+ IFS=$_mlIFS;
+ else
+ unset IFS;
+ fi;
+ unset _mlre _mlv _mlrv _mlIFS;
+ if [ -n "${_mlshdbg:-}" ]; then
+ set -$_mlshdbg;
+ fi;
+ unset _mlshdbg;
+ return $_mlstatus
+}
+BASH_FUNC_switchml%%=() {  typeset swfound=1;
+ if [ "${MODULES_USE_COMPAT_VERSION:-0}" = '1' ]; then
+ typeset swname='main';
+ if [ -e /usr/share/Modules/libexec/modulecmd.tcl ]; then
+ typeset swfound=0;
+ unset MODULES_USE_COMPAT_VERSION;
+ fi;
+ else
+ typeset swname='compatibility';
+ if [ -e /usr/share/Modules/libexec/modulecmd-compat ]; then
+ typeset swfound=0;
+ MODULES_USE_COMPAT_VERSION=1;
+ export MODULES_USE_COMPAT_VERSION;
+ fi;
+ fi;
+ if [ $swfound -eq 0 ]; then
+ echo "Switching to Modules $swname version";
+ source /usr/share/Modules/init/bash;
+ else
+ echo "Cannot switch to Modules $swname version, command not found";
+ return 1;
+ fi
+}
+BASH_FUNC_scl%%=() {  if [ "$1" = "load" -o "$1" = "unload" ]; then
+ eval "module $@";
+ else
+ /usr/bin/scl "$@";
+ fi
+}
+BASH_FUNC_ml%%=() {  module ml "$@"
+}
+NOVAS_LC_ALL=C
+SIMV_DAIDIR_PATH=/home/danielle.figueiredo/backend/tools/vcs/./simv.daidir
+NOVAS_SIGNAL_BASE_EXTRACTION=1
+SIGNAL_BASE_EXTRACTION=1
+NOVAS_VERDI_SVTB_BETA=1
+VERDI_SVTB_BETA=1
+NOVAS_VERDI_SVTB_ALPHA=1
+VERDI_SVTB_ALPHA=1
+NOVAS_VERDI_TB_HT=1
+VERDI_TB_HT=1
+NOVAS_WAVE_REDRAW_ALLVC=1
+WAVE_REDRAW_ALLVC=1
+NOVAS_TCL_LIBRARY=/Tools/synopsys/verdi/X-2025.06-SP2/etc/access/tcl86_library
+TCL_LIBRARY=/Tools/synopsys/verdi/X-2025.06-SP2/etc/access/tcl86_library
+XKEYSYMDB=/Tools/synopsys/verdi/X-2025.06-SP2/etc/access/XKeysymDB2.1
+XLOCALEDIR=/Tools/synopsys/verdi/X-2025.06-SP2/etc/access/locale
+QTWEBENGINE_CHROMIUM_FLAGS=--log-level=3
+QT_XCB_NO_XI2=1
+NOVAS_SIGNAL_BASED_BA=0
+SIGNAL_BASED_BA=0
+SNPS_SIM_DEFAULT_GUI=verdi
+FSDB_FILE=/home/danielle.figueiredo/backend/tools/vcs/inter.fsdb
+TBSIM_SIM_LOG_PATH=/home/danielle.figueiredo/backend/tools/vcs/simv.log
+VCS_UCLI_STDIN_BLOCKING=1
+FSDB_VHDL_PROTECTED=1
+FSDB_RD_IR_ENABLE=1
+FSDB_SVA_STATUS=1
+VCS_STOP_SAFE=1
+DVE_SIM_SELECT_LOOP=on
+FLEXLM_BORROWFILE=/home/danielle.figueiredo/.srv-microeletronica2-borrow.txt
+Runtime command line arguments:
+argv[0]=/home/danielle.figueiredo/backend/tools/vcs/simv
+argv[1]=-reportstats
+argv[2]=-sml=verdi
+argv[3]=+UVM_VERDI_TRACE=UVM_AWARE
+argv[4]=+fsdb+gate=off
+argv[5]=-ucli2Proc
+argv[6]=-ucli
+argv[7]=-l
+argv[8]=/home/danielle.figueiredo/backend/tools/vcs/verdiLog/sim.log
+**********Message Rewind**************
+315 profile - 100
+          CPU/Mem usage: 0.020 sys,  0.100 user,  325.21M mem
+316 Elapsed time:    0:00:10    Tue Oct 27 12:19:51 2026
+317 User CPU time used: 0 seconds
+318 System CPU time used: 0 seconds
+319 pliAppInit
+320 ndpGetenv(FSDB_FILE): /home/danielle.figueiredo/backend/tools/vcs/inter.fsdb
+321 ndpGetenv(FSDB_SVA_STATUS): 1
+322 ndpGetenv(FSDB_VHDL_PROTECTED): 1
+323 FSDB_GATE & FSDB_RTL is disabled.
+324 FSDB_DYNAMIC_ALIAS is enabled.
+325 libnuma.so open fail. libnuma.so: cannot open shared object file: No such file or directory
+326 FSDB NUMA optimize not available.
+327 FSDB_PACKED_MODE is enabled.
+328 FSDB_GATE_PACKED is enabled.
+329 [SC]Init: MemoryConsumed=0.00MB ElapsedTime=0hour 0min. 0sec.
+330 FSDB_REDUCE_VC_MEM is enabled.
+331 Enable Parallel Dumping.
+332 pliAppMiscSet: New Sim Round
+333 pliEntryInit
+334 LIBSSCORE=found /Tools/synopsys/verdi/X-2025.06-SP2/share/PLI/lib/LINUXAMD64/libsscore_vcs202506.so through $NOVAS_HOME setting.
+335 FSDB Dumper for VCS, Release Verdi_X-2025.06-SP2, Linux x86_64/64bit, 11/27/2025
+336 (C) 1996 - 2025 by Synopsys, Inc.
+337 sps_tcl_fsdbDumpfile_main at 0
+338 argv[0]: /home/danielle.figueiredo/backend/tools/vcs/inter.fsdb
+339 *Verdi* : Create FSDB file '/home/danielle.figueiredo/backend/tools/vcs/inter.fsdb'
+340 [spi_vcs_vd_ppi_create_root]: no upf option
+341 DUMPER_MEMORY_REDUCTION is enabled.
+342 compile option from '/home/danielle.figueiredo/backend/tools/vcs/simv.daidir/vcs_rebuild'.
+343   "vcs '-R' '-full64' '-sverilog' '-debug_access+all' '-kdb' '-gui' '-f' '../../rtl/cv32e40p_manifest.flist' '-top' 'tb_top' '-o' 'simv' 2>&1"
+344 sps_tcl_fsdbDumpflush_vd_main at 0 : N/A(0)
+345 *Verdi* : Flush all FSDB Files at 0 s.
+346 sps_tcl_fsdbDumpflush_vd_main at 0 : N/A(0)
+347 *Verdi* : Flush all FSDB Files at 0 s.
+348 End of simulation at 0
+349 Memory usage: 407.888 M
+350 Maximum resident set size: 114 MB
+351 Hard page faults: 2
+352 Soft page faults: 4214
+353 Elapsed time:    0:00:19    Tue Oct 27 12:20:00 2026
+354 User CPU time used: 0 seconds
+355 System CPU time used: 0 seconds
+356 Begin FSDB profile info:
+357 FSDB Writer : bc1(0) bcn(0) mtf/stf(0/2)
+FSDB Writer elapsed time : flush(0.023244) io wait(0.000000) theadpool wait(0.000000)
+FSDB Writer cpu time : MT Compression : 0
+358 End FSDB profile info
+359 FSDB closed. Name: /home/danielle.figueiredo/backend/tools/vcs/inter.fsdb Size: 8252
+360 Parallel profile     - ProducerThread:1 ConsumerThread:1 Buffer:64MB
+361                      - BlockUsed:1 Acquire:0 BufferUsed:0
+362                      - Flush:4 Expand:0 ProducerWait:0 ConsumerWait:0
+363                      - MainProducerTime:0.190534769 TotalConsumerTime:0.000000000
+364                      - ElapsedTime:9.297133000
+365 Producer   0 profile - BlockUsed:1 Acquire:0 BufferUsed:0
+366 Consumer   0 profile - Affinity:-1 CPUTime:0.000000000 LifeTime:0.000000000 (-nan%)
+367                      - BlockUsed:1 Acquire:0 BufferUsed:0
+368 SimExit
+369 Elapsed time:    0:00:19    Tue Oct 27 12:20:00 2026
+370 User CPU time used: 0 seconds
+371 System CPU time used: 0 seconds
+372 Sim process exit

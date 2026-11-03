@@ -1,0 +1,11 @@
+{"vcs1":{"timestamp_begin":1793113486.953456448, "rt":2.11, "ut":2.00, "st":0.45}}
+{"vcselab":{"timestamp_begin":1793113489.245416696, "rt":0.60, "ut":0.40, "st":0.15}}
+{"link":{"timestamp_begin":1793113489.974187555, "rt":0.44, "ut":0.30, "st":0.16}}
+{"SNPS_VCS_INTERNAL_ROOT_START_TIME": 1793113485.934204497}
+{"VCS_COMP_START_TIME": 1793113485.934204497}
+{"VCS_COMP_END_TIME": 1793114353.530023199}
+{"elabcom":{"timestamp_begin":1793113487.884069808,"rt":0.30, "ut":0.23, "st":0.10}}
+{"VCS_USER_OPTIONS": "-R -full64 -sverilog -debug_access+all -kdb -gui -f ../../rtl/cv32e40p_manifest.flist -top tb_top -o simv"}
+{"kdb": {"elabcom_name":"<Kdbresolver>", "log_dir":"simv.daidir/kdbresolverLog"}}
+{"vcs1": {"peak_mem": 512940}}
+{"vcselab": {"peak_mem": 275700}}

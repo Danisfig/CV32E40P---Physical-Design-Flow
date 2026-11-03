@@ -1,0 +1,29 @@
+./simv -reportstats -l simv.log -sml=verdi +UVM_VERDI_TRACE=UVM_AWARE +fsdb+gate=off -ucli2Proc -ucli
+debImport "-i" "-simflow" "-dbdir" "./simv.daidir"
+*Verdi* Loading libsscore_vcs202506.so
+
+*Verdi* : Enable RPC Server(672000)
+
+srcTBInvokeSim
+Chronologic VCS simulator copyright 1991-2025
+Contains Synopsys proprietary information.
+Compiler version X-2025.06-SP2_Full64; Runtime version X-2025.06-SP2_Full64;  Oct 27 12:19 2026
+Information: Term was not able to be set up using xterm-256color. Using "xterm" by default instead. (CLE-10)
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 0
+
+Simulation Performance Summary
+==============================
+Simulation started at :  Tue Oct 27 12:19:40 2026
+Elapsed Time          :  21 sec
+CPU Time              :  0.2 sec
+Virtual memory size   :  379.5 MB
+Resident set size     :  111.5 MB
+Shared memory size    :  75.5 MB
+Private memory size   :  36.0 MB
+Major page faults     :  2
+Machine name          :  srv-microeletronica2
+==============================
+
+Tue Oct 27 12:20:00 2026
+debExit

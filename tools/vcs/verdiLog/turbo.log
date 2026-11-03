@@ -1,0 +1,5 @@
+Command Line: /Tools/synopsys/verdi/X-2025.06-SP2/platform/LINUXAMD64/bin/Novas -i -simflow -simBin ./simv -simDelim -reportstats -l simv.log
+uname(Linux srv-microeletronica2 4.18.0-553.132.1.el8_10.x86_64 #1 SMP Thu Jun 11 14:27:43 UTC 2026 x86_64)
+au time 2.130877 -1.851503 -1.861652 delta 135446528 135446528 total 1217708032 1217708032
+KdbImportParallelMixAllLib time 0.010757 0.006341 0.008996 delta 34119680 34119680 total 1290600448 1290600448
+au time 24.245303 5.101627 0.579935 delta 248352768 248352768 total 1330614272 1330614272

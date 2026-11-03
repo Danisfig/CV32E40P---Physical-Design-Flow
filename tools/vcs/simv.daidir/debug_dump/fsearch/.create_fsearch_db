@@ -1,0 +1,9 @@
+#!/bin/sh -h 
+PYTHONHOME=/Tools/synopsys/vcs/X-2025.06-SP2/etc/search/pyh
+export PYTHONHOME
+PYTHONPATH=/Tools/synopsys/vcs/X-2025.06-SP2/linux64/lib/pylib27
+export PYTHONPATH
+LD_LIBRARY_PATH=/Tools/synopsys/vcs/X-2025.06-SP2/linux64/lib:/Tools/synopsys/vcs/X-2025.06-SP2/linux64/lib/pylib27
+export LD_LIBRARY_PATH
+/Tools/synopsys/vcs/X-2025.06-SP2/linux64/bin/vcsfind_create_index.exe  -z  "/home/danielle.figueiredo/backend/tools/vcs/simv.daidir/debug_dump/fsearch/./idents_CRHxXu.xml.gz" "/home/danielle.figueiredo/backend/tools/vcs/simv.daidir/debug_dump/fsearch/./idents_tapi.xml.gz" -o "/home/danielle.figueiredo/backend/tools/vcs/simv.daidir/debug_dump/fsearch/fsearch.db_tmp"
+\mv "/home/danielle.figueiredo/backend/tools/vcs/simv.daidir/debug_dump/fsearch/fsearch.db_tmp" "/home/danielle.figueiredo/backend/tools/vcs/simv.daidir/debug_dump/fsearch/fsearch.db"

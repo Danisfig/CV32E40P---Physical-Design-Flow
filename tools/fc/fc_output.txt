@@ -1,0 +1,74 @@
+ 
+                              Fusion Compiler (TM)
+
+                Version X-2025.06-SP3 for linux64 - Feb 27, 2026
+  This release has significant feature enhancements. Please review the Release
+                       Notes associated with this release.
+
+                    Copyright (c) 1988 - 2026 Synopsys, Inc.
+   This software and the associated documentation are proprietary to Synopsys,
+      Inc.  This software may only be used in accordance with the terms and
+  conditions of a written license agreement with Synopsys, Inc.  All other use,
+   reproduction, or distribution of this software is strictly prohibited.  By
+   installing, accessing, using, or executing this software, you agree that it
+  will reside on, operate within, and have access to the computers and networks
+    where such software is used ("Host System"), and that Synopsys may access
+     components and data of the Host System as necessary for it to function
+ properly, to authenticate and validate license keys, to verify that it is used
+ only in conformity with the applicable license restrictions, and to communicate
+                 error messages and associated data to Synopsys.
+
+
+Loading user preference file /home/danielle.figueiredo/.synopsys_fc_gui/preferences.tcl
+Information: Term was not able to be set up using xterm-256color . Using "xterm" by default instead. (CLE-10)
+fc_shell> start_gui
+Load ICV ICCII menu file: /Tools/synopsys/icvalidator/X-2025.06-SP2/etc/tcl-u/Icc2Menu.tcl
+ + VUE INFO: Please click View->IC Validator VUE in LayoutWindow menu
+            to launch VUE.
+
+ + VUE WARNING: couldn't open socket: address already in use
+
+ + VUE WARNING: couldn't open socket: address already in use
+
+ + VUE WARNING: couldn't open socket: address already in use
+
+ + VUE WARNING: couldn't open socket: address already in use
+
+ + VUE WARNING: couldn't open socket: address already in use
+
+ + VUE INFO: Found a usable port: 2451
+
+fc_shell> set DESIGN "cv32e40p_top"
+cv32e40p_top
+fc_shell> set PRJT_BASE "/home/danielle.figueiredo/backend"
+/home/danielle.figueiredo/backend
+fc_shell> set NDM_DIR   "${PRJT_BASE}/ndm_lib"
+/home/danielle.figueiredo/backend/ndm_lib
+fc_shell> set RTL_DIR   "${PRJT_BASE}/rtl"
+/home/danielle.figueiredo/backend/rtl
+fc_shell> set OUT_DIR   "${PRJT_BASE}/outputs"
+/home/danielle.figueiredo/backend/outputs
+fc_shell> set RPT_DIR   "${PRJT_BASE}/rpt"
+/home/danielle.figueiredo/backend/rpt
+fc_shell> set SDC_DIR   "${PRJT_BASE}/constraints"
+/home/danielle.figueiredo/backend/constraints
+fc_shell> set UPF_DIR   "${PRJT_BASE}/upf"
+/home/danielle.figueiredo/backend/upf
+fc_shell> set TECH_DIR  "${PRJT_BASE}/tech"
+/home/danielle.figueiredo/backend/tech
+fc_shell> export DESIGN_RTL_DIR"/home/danielle.figueiredo/beckend/rtl"
+Error: Current block is not defined. (DES-001)
+fc_shell> set DESIGN_STAGE "sintese_lógica"
+sintese_lÃ³gica
+fc_shell> file mkdir ${RPT_DIR}/{DESIGN_STAGE}
+fc_shell> export DESIGN_RTL_DIR="/home/danielle.figueiredo/beckend/rtl"
+Error: Current block is not defined. (DES-001)
+fc_shell> set DESIGN_RTL_DIR "/home/danielle.figueiredo/beckend/rtl"
+/home/danielle.figueiredo/beckend/rtl
+fc_shell> source /home/danielle.figueiredo/backend/tools/fc/scripts/tech_setup.tcl
+/home/danielle.figueiredo/backend/tech/saed32nm_1p9m_layer.map
+fc_shell> load_upf ${UPF_DIR}/cv32e40p_top.upf
+Error: Current block is not defined. (DES-001)
+fc_shell> commit_upf
+Error: Current block is not defined. (DES-001)
+fc_shell> 
