@@ -1,25 +1,46 @@
 # -----------------------------------------------------------------------------
-#Id: initial_design.tcl_2026-10-22_by_DanielleFigueiredo
+#Id: compile.fuison.tcl_2026-10-22_by_DanielleFigueiredo
 #
 # Project: CI Expert/UFCG - Physical Design Track
-# Version: 10_22_2026 0.1
+# Version: 11_04_2026 0.2logi
 # -----------------------------------------------------------------------------
 
-########################################################################################
+
 
 compile_fusion -from initial_map -to initial_map
 report_unloaded_registers
-report_clock_gating           > ${RPT_DIR}/report_clock_gating_initialmap.rpt
+report_clock_gating           > ${RPT_DIR}/${DESIGN_STAGE}/report_clock_gating_initialmap.rpt
+report_design                 > ${RPT_DIR}/${DESIGN_STAGE}/report_design.rpt
+report_qor                    > ${RPT_DIR}/${DESIGN_STAGE}/report_qor.rpt
 
-write_verilog   >   ${OUT_DIR}/{DESIGN}.v
-save_block -as ${DESIGN}:initial_map
 
-########################################################################################
+
+write_verilog ${OUT_DIR}/${DESIGN}.v
+save_block -as initial_map
+
+# Make a copy of last stage block and rename to the new stage ###########################
+
+set PREV_STAGE "initial_map"
+set DESIGN_STAGE "floorplan"
+# Make a copy of last stage block and rename to the new stage
+copy_block             -from ${PREV_STAGE} \
+                       -to ${DESIGN_STAGE}
+# Set the copy as the current design to work
+current_block          ${DESIGN_STAGE}
+
+save_block              -as ${DESIGN_STAGE} \
+                        -compress   
+
+############################  FLOORPLAN  ##############################################
 
 compile_fusion -from logic_opto -to logic_opto
 create_test_protocol
 set_app_option -name dft.insertion_post_logic_opto -value true
-save_block
+
+file mkdir ${RPT_DIR}/${DESIGN_STAGE}
+report_clock_gating           > ${RPT_DIR}/${DESIGN_STAGE}/report_clock_gating_initialmap.rpt
+report_design                 > ${RPT_DIR}/${DESIGN_STAGE}/report_design.rpt
+report_qor                    > ${RPT_DIR}/${DESIGN_STAGE}/report_qor.rpt
 
 #########################################################################################
 #################################### POWER GRID (PG) ####################################
@@ -67,8 +88,8 @@ create_pg_mesh_pattern pg_mesh4 -layers { {{vertical_layer: M4 } {width: 0.5} {s
 set_pg_strategy  pg_strategy4  -core  -pattern {{pattern: pg_mesh4}{nets: {VSS VDD }} } -extension {{stop: outermost_ring}}
 compile_pg -strategies pg_strategy4 -via_rule auto -ignore_drc
 
-check_pg_drc                 > ${RPT_DIR}/check_pg_drc.rpt
-check_pg_connectivity        > ${RPT_DIR}/check_pg_connectivity.rpt
+check_pg_drc                 > ${RPT_DIR}/${DESIGN_STAGE}/check_pg_drc.rpt
+check_pg_connectivity        > ${RPT_DIR}/${DESIGN_STAGE}/check_pg_connectivity.rpt
 
 
 
@@ -79,13 +100,18 @@ check_pg_connectivity        > ${RPT_DIR}/check_pg_connectivity.rpt
 compile_fusion -from initial_place -to initial_place
 # review layout: buffering aware timing driven placement
 all_high_transitive_fanout -nets -threshold 100
-report_design                > ${RPT_DIR}/report_design_initialplace.rpt
 
+
+set DESIGN_STAGE "placement"
+file mkdir ${RPT_DIR}/${DESIGN_STAGE}
+report_design                > ${RPT_DIR}/${DESIGN_STAGE}/report_design_initialplace.rpt
+report_clock_gating           > ${RPT_DIR}/${DESIGN_STAGE}/report_clock_gating_initialmap.rpt
+report_qor                    > ${RPT_DIR}/${DESIGN_STAGE}/report_qor.rpt
 
 
 #######################################################################################
 compile_fusion -from initial_drc -to initial_drc
-report_design                > ${RPT_DIR}/report_design_initialdrc.rpt
+report_design                > ${RPT_DIR}/${DESIGN_STAGE}/report_design_initialdrc.rpt
 
 
 # cell count should have increased
@@ -99,8 +125,8 @@ get_scan_chain_count
 compile_fusion -from initial_opto -to initial_opto
 get_scan_chain_count
 # GUI: visualize scan chains
-check_legality               > ${RPT_DIR}/check_legality_initialopto.rpt
-report_optimization_history  > ${RPT_DIR}/report_optimization_history_initialopto.rpt
+check_legality               > ${RPT_DIR}/${DESIGN_STAGE}/check_legality_initialopto.rpt
+report_optimization_history  > ${RPT_DIR}/${DESIGN_STAGE}/report_optimization_history_initialopto.rpt
 
 
 
@@ -108,9 +134,9 @@ report_optimization_history  > ${RPT_DIR}/report_optimization_history_initialopt
 #######################################################################################
 compile_fusion -from final_place -to final_place
 # review layout: final placement, placement legalized
-check_legality            > ${RPT_DIR}/check_legality_finalplace.rpt
-report_qor -summary       > ${RPT_DIR}/report_qor_finalplace.rpt
-report_power              > ${RPT_DIR}/report_power_finalplace.rpt
+check_legality            > ${RPT_DIR}/${DESIGN_STAGE}/check_legality_finalplace.rpt
+report_qor -summary       > ${RPT_DIR}/${DESIGN_STAGE}/report_qor_finalplace.rpt
+report_power              > ${RPT_DIR}/${DESIGN_STAGE}/report_power_finalplace.rpt
 
 
 
@@ -118,8 +144,8 @@ report_power              > ${RPT_DIR}/report_power_finalplace.rpt
 
 #######################################################################################
 compile_fusion -from final_opto -to final_opto
-report_power              > ${RPT_DIR}/report_power_finalopto.rpt
-report_qor -summary       > ${RPT_DIR}/report_qor_finalopto.rpt
+report_power              > ${RPT_DIR}/${DESIGN_STAGE}/report_power_finalopto.rpt
+report_qor -summary       > ${RPT_DIR}/${DESIGN_STAGE}/report_qor_finalopto.rpt
 
 
 

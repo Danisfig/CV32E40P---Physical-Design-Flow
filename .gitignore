@@ -1,0 +1,19 @@
+#PASTA COM NDM
+
+/ndm_lib/
+/db/
+dlib/
+/tech/
+
+#Relatórios e resultados
+
+/outputs/
+
+#arquivos
+
+*.lib
+*.db
+*.gds
+*.map
+*.lef
+*.svf

@@ -1,0 +1,26 @@
+
+ mapping = /home/danielle.figueiredo/backend/tech/saed32nm_1p9m_layer.map 
+
+
+Corner: best_case
+ early_spec = minTLU
+ minTLU = /home/danielle.figueiredo/backend/tech/saed32nm_1p9m_Cmin.tluplus 
+ late_spec = minTLU
+ minTLU = /home/danielle.figueiredo/backend/tech/saed32nm_1p9m_Cmin.tluplus 
+
+
+Corner: typical_case
+ early_spec = typTLU
+ typTLU = /home/danielle.figueiredo/backend/tech/saed32nm_1p9m_nominal.tluplus 
+ late_spec = typTLU
+ typTLU = /home/danielle.figueiredo/backend/tech/saed32nm_1p9m_nominal.tluplus 
+
+
+Corner: worst_case
+ early_spec = maxTLU
+ maxTLU = /home/danielle.figueiredo/backend/tech/saed32nm_1p9m_Cmax.tluplus 
+ late_spec = maxTLU
+ maxTLU = /home/danielle.figueiredo/backend/tech/saed32nm_1p9m_Cmax.tluplus 
+
+library = cv32e40p_top.dlib 
+1

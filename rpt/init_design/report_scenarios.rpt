@@ -1,0 +1,15 @@
+****************************************
+Report : scenario
+Design : cv32e40p_top
+Version: X-2025.06-SP3
+Date   : Thu Nov 26 16:59:41 2026
+****************************************
+
+                                                                     Leakage  Dynamic                              Cell  Signal
+Name            Mode            Corner          Active  Setup  Hold  Power    Power    Max_tran  Max_cap  Min_cap  EM    EM
+----------------------------------------------------------------------------------------------------------------------------------
+ff_scenario *   func            best_case       true    true   true  true     true     true      true     true     false false
+tt_scenario *   func            typical_case    true    true   true  true     true     true      true     true     false false
+ss_scenario *   func            worst_case      true    true   true  true     true     true      true     true     false false
+
+1

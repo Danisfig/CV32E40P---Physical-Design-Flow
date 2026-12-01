@@ -1,0 +1,67 @@
+///////////////////////////////////////////////////////////////////////////////
+//
+// Copyright 2020 OpenHW Group
+//
+// Licensed under the Solderpad Hardware Licence, Version 2.0 (the "License");
+// you may not use this file except in compliance with the License.
+// You may obtain a copy of the License at
+//
+//     https://solderpad.org/licenses/
+//
+// Unless required by applicable law or agreed to in writing, software
+// distributed under the License is distributed on an "AS IS" BASIS,
+// WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+// See the License for the specific language governing permissions and
+// limitations under the License.
+//
+///////////////////////////////////////////////////////////////////////////////
+//
+// Manifest for the CV32E40P RTL model.
+//   - Intended to be used by both synthesis and simulation.
+//   - Relevent synthesis and simulation scripts/Makefiles must set the shell
+//     ENV variable RTL_DIR as required.
+//
+///////////////////////////////////////////////////////////////////////////////
+
+//set RTL_DIR "/home/danielle.figueiredo/backend/rtl"
+
+${RTL_DIR}/tb_top.sv
+
++incdir+${RTL_DIR}/include
++incdir+${RTL_DIR}/bhv
++incdir+${RTL_DIR}/bhv/include
++incdir+${RTL_DIR}/../sva
+
+${RTL_DIR}/include/cv32e40p_apu_core_pkg.sv
+${RTL_DIR}/include/cv32e40p_fpu_pkg.sv
+${RTL_DIR}/include/cv32e40p_pkg.sv
+${RTL_DIR}/cv32e40p_if_stage.sv
+${RTL_DIR}/cv32e40p_cs_registers.sv
+${RTL_DIR}/cv32e40p_register_file_ff.sv
+${RTL_DIR}/cv32e40p_load_store_unit.sv
+${RTL_DIR}/cv32e40p_id_stage.sv
+${RTL_DIR}/cv32e40p_aligner.sv
+${RTL_DIR}/cv32e40p_decoder.sv
+${RTL_DIR}/cv32e40p_compressed_decoder.sv
+${RTL_DIR}/cv32e40p_fifo.sv
+${RTL_DIR}/cv32e40p_prefetch_buffer.sv
+${RTL_DIR}/cv32e40p_hwloop_regs.sv
+${RTL_DIR}/cv32e40p_mult.sv
+${RTL_DIR}/cv32e40p_int_controller.sv
+${RTL_DIR}/cv32e40p_ex_stage.sv
+${RTL_DIR}/cv32e40p_alu_div.sv
+${RTL_DIR}/cv32e40p_alu.sv
+${RTL_DIR}/cv32e40p_ff_one.sv
+${RTL_DIR}/cv32e40p_popcnt.sv
+${RTL_DIR}/cv32e40p_apu_disp.sv
+${RTL_DIR}/cv32e40p_controller.sv
+${RTL_DIR}/cv32e40p_obi_interface.sv
+${RTL_DIR}/cv32e40p_prefetch_controller.sv
+${RTL_DIR}/cv32e40p_sleep_unit.sv
+${RTL_DIR}/cv32e40p_core.sv
+
+${RTL_DIR}/cv32e40p_top.sv
+
+${RTL_DIR}/cv32e40p_clock_gate_saed32.sv
+${RTL_DIR}/bhv/include/cv32e40p_tracer_pkg.sv
+${RTL_DIR}/bhv/cv32e40p_tb_wrapper.sv

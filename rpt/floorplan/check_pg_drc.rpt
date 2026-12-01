@@ -1,0 +1,19 @@
+Command check_pg_drc started  at Tue Nov  3 16:51:56 2026
+Command check_pg_drc finished at Tue Nov  3 16:52:05 2026
+CPU usage for check_pg_drc: 8.82 seconds ( 0.00 hours)
+Elapsed time for check_pg_drc: 8.84 seconds ( 0.00 hours)
+Total number of errors found: 175325
+   124874 shorts on M1
+   3132 shorts on M2
+   90 shorts on VIA2
+   1672 shorts on M3
+   37713 insufficient spacings on M1
+   2088 insufficient spacings on VIA1
+   1160 insufficient spacings on M2
+   162 insufficient spacings on VIA2
+   798 insufficient spacings on M3
+   2178 error between cuts on different layers on M2
+   1458 error between cuts on different layers on M3
+------------
+Description of the errors can be seen in gui error set "DRC_report_by_check_pg_drc"
+------------

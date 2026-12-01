@@ -21,14 +21,41 @@ set RPT_DIR   "${PRJT_BASE}/rpt"
 set SDC_DIR   "${PRJT_BASE}/constraints"
 set UPF_DIR   "${PRJT_BASE}/upf"
 set TECH_DIR  "${PRJT_BASE}/tech"
+set DLIB_DIR  "${PRJT_BASE}/dlib"
 
-set DESIGN_RTL_DIR "/home/danielle.figueiredo/beckend/rtl"
+set DESIGN_RTL_DIR "/home/danielle.figueiredo/backend/rtl"
 
-set DESIGN_STAGE "sintese_lógica"
-file mkdir ${RPT_DIR}/{DESIGN_STAGE}
+set DESIGN_STAGE "init_design"
+file mkdir ${RPT_DIR}/${DESIGN_STAGE}
 
 #TECH FILE######################################################################
 source /home/danielle.figueiredo/backend/tools/fc/scripts/tech_setup.tcl
+
+
+###############################################################################
+# Creation of Design Library
+###############################################################################
+
+set DESIGN_LIBRARY ${DLIB_DIR}/cv32e40p_top.dlib
+file delete -force $DESIGN_LIBRARY
+create_lib -technology $TECH_FILE -ref_libs $REFERENCE_LIBRARY $DESIGN_LIBRARY
+
+###############################################################################
+#SVF FLOW
+###############################################################################
+set_svf ${OUT_DIR}/${DESIGN}.svf
+
+###############################################################################
+############################ READ RTL #########################################
+###############################################################################
+
+
+analyze -format sv -vcs "-f ${RTL_DIR}/cv32e40p_manifest.flist"
+
+elaborate ${DESIGN}
+set_top_module ${DESIGN}
+
+
 ###############################################################################
 # UPF file
 ###############################################################################
@@ -36,67 +63,35 @@ source /home/danielle.figueiredo/backend/tools/fc/scripts/tech_setup.tcl
 load_upf ${UPF_DIR}/cv32e40p_top.upf
 commit_upf
 
-###############################################################################
-# Creation of Design Library
-###############################################################################
-
-set DESIGN_LIBRARY cv32e40p_top.dlib
-file delete -force $DESIGN_LIBRARY
-create_lib -technology $TECH_FILE -ref_libs $REFERENCE_LIBRARY $DESIGN_LIBRARY
-
-###############################################################################
-# WORK library
-###############################################################################
-
-define_design_lib WORK -path ./WORK
-
-###############################################################################
-############################ READ RTL #########################################
-###############################################################################
-
-file delete -force $DESIGN_LIBRARY
-create_lib -technology $TECH_FILE -ref_libs $REFERENCE_LIBRARY $DESIGN_LIBRARY
-
-analyze -format verilog -vcs {-f ${RTL_DIR}/cv32e40p_manifest.flist}
-
-elaborate ${DESIGN}
-set_top_module ${DESIGN}
-
-###############################################################################
-# Constraints
-###############################################################################
-
-read_sdc ${SDC_DIR}/cv32e40p_core.sdc
 
 ################################################################################
 # Create analysis scenarios
 ################################################################################
-#source ${PRJT_BASE}/tools/fc/scripts/scenarios.tcl -echo -verbose
+source ${PRJT_BASE}/tools/fc/scripts/scenarios.tcl -echo -verbose
 
-#current_scenario <scenario_name>
+current_scenario tt_scenario
 
-#report_lib -parasitic_tech <file.dlib>
+report_lib -parasitic_tech cv32e40p_top.dlib
 
-#report_parasitic_parameters > ${RPT_DIR}/report_parasitic_parameters.rpt
+report_parasitic_parameters > ${RPT_DIR}/${DESIGN_STAGE}/report_parasitic_parameters.rpt
 
-#get_corners
-#all_corners
+get_corners
+all_corners
 
 # Adding app option to avoid assign in netlist
-#set_app_options -name opt.port.eliminate_verilog_assign -value true
+set_app_options -name opt.port.eliminate_verilog_assign -value true
 
 
 #report_design        > ${RPT_DIR}/${DESIGN_STAGE}/report_design.rpt
 #report_qor           > ${RPT_DIR}/${DESIGN_STAGE}/report_qor.rpt
 #report_clocks        > ${RPT_DIR}/${DESIGN_STAGE}/report_clocks.rpt
-#report_scenarios     > ${RPT_DIR}/${DESIGN_STAGE}/report_scenarios.rpt
+report_scenarios     > ${RPT_DIR}/${DESIGN_STAGE}/report_scenarios.rpt
 
 ###############################################################################
-# Power optimization strategy
+# Optimization strategy
 ###############################################################################
 
-set_qor_strategy -stage synthesis -metric total_power
-set_app_options -name opt.power.mode -value total
+set_qor_strategy -stage synthesis -metric timing
 
 set_dont_touch [get_lib_cells */TIE*] false
 set_lib_cell_purpose -include optimization [get_lib_cells */TIE*]
@@ -105,12 +100,9 @@ set_lib_cell_purpose -include optimization [get_lib_cells */TIE*]
 # Inicialization Floorplan and Pin Placement
 ###############################################################################
 
-set_auto_floorplan_constraints -core_utilization 0.7 -side_ratio {1 2} -core_offset 6
+set_auto_floorplan_constraints -core_utilization 0.7 -side_ratio {1 1} -core_offset 6
 
 set_block_pin_constraints -self -allowed_layers "M3 M4 M5 M6"
-
-# Optimizations
-source ../scripts/cts_setup.tcl
 
 
 

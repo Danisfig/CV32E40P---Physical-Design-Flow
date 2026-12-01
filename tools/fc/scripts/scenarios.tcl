@@ -20,11 +20,11 @@ create_corner best_case
 current_corner best_case
 
 
-set_parasitic_parameters -corner worst_case -early_spec minTLU -late_spec minTLU
-set_process_number 1.0
-set_process_label fast
-set_voltage -object_list VDD 1.16
-set_voltage -object_list VSS 0.0
+set_parasitic_parameters -corner best_case -early_spec minTLU -late_spec minTLU
+set_process_number 1.01
+#set_process_label fast
+set_voltage -object_list VDD 1.16 -corner best_case
+set_voltage -object_list VSS 0.0 -corner best_case
 set_temperature -40
 
 
@@ -35,11 +35,11 @@ create_corner typical_case
 current_corner typical_case
 
 
-set_parasitic_parameters -corner worst_case -early_spec typTLU -late_spec typTLU
-set_process_number 1.0
-set_process_label typ
-set_voltage -object_list VDD 1.05
-set_voltage -object_list VSS 0.0
+set_parasitic_parameters -corner typical_case -early_spec typTLU -late_spec typTLU
+set_process_number 1.00
+#set_process_label typ
+set_voltage -object_list VDD 1.05 -corner typical_case
+set_voltage -object_list VSS 0.0 -corner typical_case
 set_temperature 25
 
 
@@ -48,14 +48,14 @@ set_temperature 25
 ################################# Corner SS #######################################
 ###################################################################################
 create_corner worst_case
-current_corner best_case
+current_corner worst_case
 
 
 set_parasitic_parameters -corner worst_case -early_spec maxTLU -late_spec maxTLU
-set_process_number 1.0
-set_process_label slow
-set_voltage -object_list VDD 0.70
-set_voltage -object_list VSS 0.0
+set_process_number 0.99
+#set_process_label slow
+set_voltage -object_list VDD 0.95 -corner worst_case
+set_voltage -object_list VSS 0.0 -corner worst_case
 set_temperature 125
 
 
@@ -65,33 +65,34 @@ set_temperature 125
 ###################################################################################
 ###################################################################################
 
-##SCENARIO FF
+##SCENARIO FF####################################################
 create_scenario -name ff_scenario -mode func -corner best_case 
 current_scenario ff_scenario
 
-set_operating_conditions -analysis_type on_chip_variation -library [gest_libs *ff1p16vn40c*]
-set_scenario_status func::best_case -setup true -hold true
+# Constraints
+source ${SDC_DIR}/cv32e40p_core.sdc
 
-set target_lybrary ".."
-set link_library $target_library
 
-##SCENARIO TT
+##SCENARIO TT####################################################
 create_scenario -name tt_scenario -mode func -corner typical_case 
 current_scenario tt_scenario
 
-set_operating_conditions -analysis_type on_chip_variation -library [gest_libs *tt1p05v25c*]
-set_scenario_status func::best_case -setup true -hold true
+# Constraints
+source ${SDC_DIR}/cv32e40p_core.sdc
 
-
-##SCENARIO SS
+##SCENARIO SS####################################################
 create_scenario -name ss_scenario -mode func -corner worst_case 
 current_scenario ss_scenario
 
-set_operating_conditions -analysis_type on_chip_variation -library [gest_libs *ss0p7v125c*]
-set_scenario_status func::best_case -setup true -hold true
+# Constraints
+source ${SDC_DIR}/cv32e40p_core.sdc
 
 
-set_scenarios_status -active true {ff_sceanrio tt_scenario ss_scenario}
+# Configuração de Status do MCMM
+set_scenario_status -active true {ff_scenario tt_scenario ss_scenario}
+set_scenario_status -setup {true} -hold {true} ff_scenario
+set_scenario_status -setup {true} -hold {true} tt_scenario
+set_scenario_status -setup {true} -hold {true} ss_scenario
 
 
 

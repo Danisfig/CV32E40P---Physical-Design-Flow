@@ -1,0 +1,1 @@
+//Tools/PDK/SAED32/EDK_Digital/tech/ant/saed32nm_ant_1p9m.tcl

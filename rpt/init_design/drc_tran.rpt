@@ -1,0 +1,691 @@
+****************************************
+Report : constraint
+        -all_violators
+        -max_transition
+Design : cv32e40p_top
+Version: X-2025.06-SP3
+Date   : Thu Nov 26 16:59:41 2026
+****************************************
+
+
+
+   Mode: func Corner: best_case
+   Scenario: ff_scenario
+   max_transition                                                              
+                             Required        Actual                            
+   Net                      Transition     Transition        Slack  Violation  
+  ---------------------------------------------------------------------------
+   core_i/ctmn_26900            0.05           0.08          -0.04  (VIOLATED) 
+     PIN : core_i/if_stage_i/prefetch_buffer_i/instruction_obi_i/state_q_reg/Q
+                                0.05           0.08          -0.04  (VIOLATED) 
+
+   core_i/N4718                 0.05           0.07          -0.02  (VIOLATED) 
+     PIN : core_i/A5264/Y       0.05           0.07          -0.02  (VIOLATED) 
+
+   core_i/if_stage_i/prefetch_buffer_i/instruction_obi_i/state_q
+                                0.09           0.11          -0.02  (VIOLATED) 
+     PIN : core_i/if_stage_i/prefetch_buffer_i/instruction_obi_i/state_q_reg/QN
+                                0.09           0.11          -0.02  (VIOLATED) 
+
+   core_i/mult_operand_b_ex[1]
+                                0.09           0.10          -0.01  (VIOLATED) 
+     PIN : core_i/id_stage_i/mult_operand_b_ex_o_reg[1]/QN
+                                0.09           0.10          -0.01  (VIOLATED) 
+
+   core_i/mult_operand_b_ex[2]
+                                0.09           0.09          -0.00  (VIOLATED) 
+     PIN : core_i/id_stage_i/mult_operand_b_ex_o_reg[2]/QN
+                                0.09           0.09          -0.00  (VIOLATED) 
+
+   core_i/mult_operand_b_ex[0]
+                                0.09           0.09          -0.00  (VIOLATED) 
+     PIN : core_i/id_stage_i/mult_operand_b_ex_o_reg[0]/QN
+                                0.09           0.09          -0.00  (VIOLATED) 
+
+   core_i/alu_operator_ex[0]
+                                0.05           0.05          -0.00  (VIOLATED) 
+     PIN : core_i/id_stage_i/alu_operator_ex_o_reg[0]/Q
+                                0.05           0.05          -0.00  (VIOLATED) 
+
+   core_i/mult_operand_b_ex[3]
+                                0.09           0.09          -0.00  (VIOLATED) 
+     PIN : core_i/id_stage_i/mult_operand_b_ex_o_reg[3]/QN
+                                0.09           0.09          -0.00  (VIOLATED) 
+
+   core_i/mult_operand_b_ex[5]
+                                0.09           0.09          -0.00  (VIOLATED) 
+     PIN : core_i/id_stage_i/mult_operand_b_ex_o_reg[5]/QN
+                                0.09           0.09          -0.00  (VIOLATED) 
+
+   core_i/mult_operand_b_ex[7]
+                                0.09           0.09          -0.00  (VIOLATED) 
+     PIN : core_i/id_stage_i/mult_operand_b_ex_o_reg[7]/QN
+                                0.09           0.09          -0.00  (VIOLATED) 
+
+   core_i/alu_operator_ex[1]
+                                0.05           0.05          -0.00  (VIOLATED) 
+     PIN : core_i/id_stage_i/alu_operator_ex_o_reg[1]/Q
+                                0.05           0.05          -0.00  (VIOLATED) 
+
+   core_i/mult_operand_b_ex[4]
+                                0.09           0.09          -0.00  (VIOLATED) 
+     PIN : core_i/id_stage_i/mult_operand_b_ex_o_reg[4]/QN
+                                0.09           0.09          -0.00  (VIOLATED) 
+
+  ---------------------------------------------------------------------------
+   Number of max_transition violation(s): 12
+
+   Mode: func Corner: typical_case
+   Scenario: tt_scenario
+   max_transition                                                              
+                             Required        Actual                            
+   Net                      Transition     Transition        Slack  Violation  
+  ---------------------------------------------------------------------------
+   core_i/N4317                 0.17           0.26          -0.09  (VIOLATED) 
+     PIN : core_i/A5002/Y       0.17           0.26          -0.09  (VIOLATED) 
+
+   core_i/if_stage_i/prefetch_buffer_i/instruction_obi_i/state_q
+                                0.09           0.16          -0.07  (VIOLATED) 
+     PIN : core_i/if_stage_i/prefetch_buffer_i/instruction_obi_i/state_q_reg/QN
+                                0.09           0.16          -0.07  (VIOLATED) 
+
+   core_i/useincr_addr_ex       0.17           0.24          -0.07  (VIOLATED) 
+     PIN : core_i/id_stage_i/prepost_useincr_ex_o_reg/Q
+                                0.17           0.24          -0.07  (VIOLATED) 
+
+   core_i/mult_operand_b_ex[1]
+                                0.09           0.15          -0.06  (VIOLATED) 
+     PIN : core_i/id_stage_i/mult_operand_b_ex_o_reg[1]/QN
+                                0.09           0.15          -0.06  (VIOLATED) 
+
+   core_i/ctmn_26900            0.05           0.12          -0.06  (VIOLATED) 
+     PIN : core_i/if_stage_i/prefetch_buffer_i/instruction_obi_i/state_q_reg/Q
+                                0.05           0.12          -0.06  (VIOLATED) 
+
+   core_i/mult_operand_b_ex[2]
+                                0.09           0.14          -0.06  (VIOLATED) 
+     PIN : core_i/id_stage_i/mult_operand_b_ex_o_reg[2]/QN
+                                0.09           0.14          -0.06  (VIOLATED) 
+
+   core_i/mult_operand_b_ex[0]
+                                0.09           0.14          -0.06  (VIOLATED) 
+     PIN : core_i/id_stage_i/mult_operand_b_ex_o_reg[0]/QN
+                                0.09           0.14          -0.06  (VIOLATED) 
+
+   core_i/N4718                 0.05           0.11          -0.06  (VIOLATED) 
+     PIN : core_i/A5264/Y       0.05           0.11          -0.06  (VIOLATED) 
+
+   core_i/mult_operand_b_ex[3]
+                                0.09           0.14          -0.06  (VIOLATED) 
+     PIN : core_i/id_stage_i/mult_operand_b_ex_o_reg[3]/QN
+                                0.09           0.14          -0.06  (VIOLATED) 
+
+   core_i/mult_operand_b_ex[5]
+                                0.09           0.14          -0.05  (VIOLATED) 
+     PIN : core_i/id_stage_i/mult_operand_b_ex_o_reg[5]/QN
+                                0.09           0.14          -0.05  (VIOLATED) 
+
+   core_i/mult_operand_b_ex[7]
+                                0.09           0.14          -0.05  (VIOLATED) 
+     PIN : core_i/id_stage_i/mult_operand_b_ex_o_reg[7]/QN
+                                0.09           0.14          -0.05  (VIOLATED) 
+
+   core_i/mult_operand_b_ex[11]
+                                0.09           0.14          -0.05  (VIOLATED) 
+     PIN : core_i/id_stage_i/mult_operand_b_ex_o_reg[11]/QN
+                                0.09           0.14          -0.05  (VIOLATED) 
+
+   core_i/mult_operand_b_ex[4]
+                                0.09           0.14          -0.05  (VIOLATED) 
+     PIN : core_i/id_stage_i/mult_operand_b_ex_o_reg[4]/QN
+                                0.09           0.14          -0.05  (VIOLATED) 
+
+   core_i/mult_operand_b_ex[9]
+                                0.09           0.14          -0.05  (VIOLATED) 
+     PIN : core_i/id_stage_i/mult_operand_b_ex_o_reg[9]/QN
+                                0.09           0.14          -0.05  (VIOLATED) 
+
+   core_i/mult_operand_b_ex[6]
+                                0.09           0.14          -0.05  (VIOLATED) 
+     PIN : core_i/id_stage_i/mult_operand_b_ex_o_reg[6]/QN
+                                0.09           0.14          -0.05  (VIOLATED) 
+
+   core_i/mult_operand_b_ex[8]
+                                0.09           0.13          -0.05  (VIOLATED) 
+     PIN : core_i/id_stage_i/mult_operand_b_ex_o_reg[8]/QN
+                                0.09           0.13          -0.05  (VIOLATED) 
+
+   core_i/mult_operand_b_ex[10]
+                                0.09           0.13          -0.05  (VIOLATED) 
+     PIN : core_i/id_stage_i/mult_operand_b_ex_o_reg[10]/QN
+                                0.09           0.13          -0.05  (VIOLATED) 
+
+   core_i/mult_operand_b_ex[14]
+                                0.09           0.13          -0.04  (VIOLATED) 
+     PIN : core_i/id_stage_i/mult_operand_b_ex_o_reg[14]/QN
+                                0.09           0.13          -0.04  (VIOLATED) 
+
+   core_i/mult_operand_b_ex[12]
+                                0.09           0.12          -0.04  (VIOLATED) 
+     PIN : core_i/id_stage_i/mult_operand_b_ex_o_reg[12]/QN
+                                0.09           0.12          -0.04  (VIOLATED) 
+
+   core_i/mult_operand_b_ex[13]
+                                0.09           0.12          -0.04  (VIOLATED) 
+     PIN : core_i/id_stage_i/mult_operand_b_ex_o_reg[13]/QN
+                                0.09           0.12          -0.04  (VIOLATED) 
+
+   core_i/pc_set                0.17           0.20          -0.03  (VIOLATED) 
+     PIN : core_i/A9894/Y       0.17           0.20          -0.03  (VIOLATED) 
+
+   core_i/mult_operand_b_ex[15]
+                                0.09           0.11          -0.03  (VIOLATED) 
+     PIN : core_i/id_stage_i/mult_operand_b_ex_o_reg[15]/QN
+                                0.09           0.11          -0.03  (VIOLATED) 
+
+   core_i/mult_operand_b_ex[17]
+                                0.09           0.11          -0.02  (VIOLATED) 
+     PIN : core_i/id_stage_i/mult_operand_b_ex_o_reg[17]/QN
+                                0.09           0.11          -0.02  (VIOLATED) 
+
+   core_i/ctmn_26995            0.08           0.11          -0.02  (VIOLATED) 
+     PIN : core_i/ctmi_4450/Y
+                                0.08           0.11          -0.02  (VIOLATED) 
+
+   core_i/ctmn_25573            0.08           0.11          -0.02  (VIOLATED) 
+     PIN : core_i/ctmi_30266/Y
+                                0.08           0.11          -0.02  (VIOLATED) 
+
+   core_i/mult_operand_b_ex[16]
+                                0.09           0.11          -0.02  (VIOLATED) 
+     PIN : core_i/id_stage_i/mult_operand_b_ex_o_reg[16]/QN
+                                0.09           0.11          -0.02  (VIOLATED) 
+
+   core_i/mult_operand_b_ex[19]
+                                0.09           0.11          -0.02  (VIOLATED) 
+     PIN : core_i/id_stage_i/mult_operand_b_ex_o_reg[19]/QN
+                                0.09           0.11          -0.02  (VIOLATED) 
+
+   core_i/mult_operand_b_ex[18]
+                                0.09           0.10          -0.02  (VIOLATED) 
+     PIN : core_i/id_stage_i/mult_operand_b_ex_o_reg[18]/QN
+                                0.09           0.10          -0.02  (VIOLATED) 
+
+   core_i/id_stage_i/ctmn_23194
+                                0.08           0.10          -0.02  (VIOLATED) 
+     PIN : core_i/id_stage_i/ctmi_27543/Y
+                                0.08           0.10          -0.02  (VIOLATED) 
+
+   core_i/alu_operator_ex[0]
+                                0.05           0.07          -0.02  (VIOLATED) 
+     PIN : core_i/id_stage_i/alu_operator_ex_o_reg[0]/Q
+                                0.05           0.07          -0.02  (VIOLATED) 
+
+   core_i/N4028                 0.08           0.10          -0.01  (VIOLATED) 
+     PIN : core_i/A7490/Y       0.08           0.10          -0.01  (VIOLATED) 
+
+   core_i/alu_operator_ex[1]
+                                0.05           0.07          -0.01  (VIOLATED) 
+     PIN : core_i/id_stage_i/alu_operator_ex_o_reg[1]/Q
+                                0.05           0.07          -0.01  (VIOLATED) 
+
+   core_i/mult_operand_b_ex[24]
+                                0.09           0.10          -0.01  (VIOLATED) 
+     PIN : core_i/id_stage_i/mult_operand_b_ex_o_reg[24]/QN
+                                0.09           0.10          -0.01  (VIOLATED) 
+
+   core_i/mult_operand_b_ex[20]
+                                0.09           0.10          -0.01  (VIOLATED) 
+     PIN : core_i/id_stage_i/mult_operand_b_ex_o_reg[20]/QN
+                                0.09           0.10          -0.01  (VIOLATED) 
+
+   core_i/N5338                 0.08           0.09          -0.01  (VIOLATED) 
+     PIN : core_i/A7781/Y       0.08           0.09          -0.01  (VIOLATED) 
+
+   core_i/ctmn_27320            0.08           0.09          -0.01  (VIOLATED) 
+     PIN : core_i/ctmi_4502/Y
+                                0.08           0.09          -0.01  (VIOLATED) 
+
+   core_i/N3956                 0.08           0.09          -0.01  (VIOLATED) 
+     PIN : core_i/A9650/Y       0.08           0.09          -0.01  (VIOLATED) 
+
+   core_i/ctmn_27277            0.08           0.09          -0.01  (VIOLATED) 
+     PIN : core_i/ex_stage_i/alu_i/alu_div_i/RemSel_SP_reg/QN
+                                0.08           0.09          -0.01  (VIOLATED) 
+
+   core_i/mult_operand_b_ex[21]
+                                0.09           0.09          -0.01  (VIOLATED) 
+     PIN : core_i/id_stage_i/mult_operand_b_ex_o_reg[21]/QN
+                                0.09           0.09          -0.01  (VIOLATED) 
+
+   core_i/ctmn_26358            0.05           0.06          -0.01  (VIOLATED) 
+     PIN : core_i/A2440/Y       0.05           0.06          -0.01  (VIOLATED) 
+
+   core_i/ex_stage_i/mult_i/N5789
+                                0.08           0.09          -0.01  (VIOLATED) 
+     PIN : core_i/ex_stage_i/mult_i/A8151/Y
+                                0.08           0.09          -0.01  (VIOLATED) 
+
+   core_i/mult_operand_b_ex[22]
+                                0.09           0.09          -0.00  (VIOLATED) 
+     PIN : core_i/id_stage_i/mult_operand_b_ex_o_reg[22]/QN
+                                0.09           0.09          -0.00  (VIOLATED) 
+
+   core_i/mult_operand_b_ex[23]
+                                0.09           0.09          -0.00  (VIOLATED) 
+     PIN : core_i/id_stage_i/mult_operand_b_ex_o_reg[23]/QN
+                                0.09           0.09          -0.00  (VIOLATED) 
+
+   core_i/ex_stage_i/mult_i/N5793
+                                0.08           0.08          -0.00  (VIOLATED) 
+     PIN : core_i/ex_stage_i/mult_i/A8153/Y
+                                0.08           0.08          -0.00  (VIOLATED) 
+
+   core_i/ctmn_26299            0.08           0.08          -0.00  (VIOLATED) 
+     PIN : core_i/ctmi_31091/Y
+                                0.08           0.08          -0.00  (VIOLATED) 
+
+   core_i/ex_stage_i/mult_i/ctmn_4364
+                                0.08           0.08          -0.00  (VIOLATED) 
+     PIN : core_i/ex_stage_i/mult_i/ctmi_5102/Y
+                                0.08           0.08          -0.00  (VIOLATED) 
+
+   core_i/ex_stage_i/mult_i/N5750
+                                0.08           0.08          -0.00  (VIOLATED) 
+     PIN : core_i/ex_stage_i/mult_i/A8125/Y
+                                0.08           0.08          -0.00  (VIOLATED) 
+
+  ---------------------------------------------------------------------------
+   Number of max_transition violation(s): 47
+
+   Mode: func Corner: worst_case
+   Scenario: ss_scenario
+   max_transition                                                              
+                             Required        Actual                            
+   Net                      Transition     Transition        Slack  Violation  
+  ---------------------------------------------------------------------------
+   core_i/N4317                 0.18           0.38          -0.20  (VIOLATED) 
+     PIN : core_i/A5002/Y       0.18           0.38          -0.20  (VIOLATED) 
+
+   core_i/useincr_addr_ex       0.19           0.36          -0.17  (VIOLATED) 
+     PIN : core_i/id_stage_i/prepost_useincr_ex_o_reg/Q
+                                0.19           0.36          -0.17  (VIOLATED) 
+
+   core_i/if_stage_i/prefetch_buffer_i/instruction_obi_i/state_q
+                                0.13           0.26          -0.13  (VIOLATED) 
+     PIN : core_i/if_stage_i/prefetch_buffer_i/instruction_obi_i/state_q_reg/QN
+                                0.13           0.26          -0.13  (VIOLATED) 
+
+   core_i/pc_set                0.18           0.31          -0.12  (VIOLATED) 
+     PIN : core_i/A9894/Y       0.18           0.31          -0.12  (VIOLATED) 
+
+   core_i/mult_operand_b_ex[1]
+                                0.13           0.24          -0.11  (VIOLATED) 
+     PIN : core_i/id_stage_i/mult_operand_b_ex_o_reg[1]/QN
+                                0.13           0.24          -0.11  (VIOLATED) 
+
+   core_i/mult_operand_b_ex[2]
+                                0.13           0.23          -0.10  (VIOLATED) 
+     PIN : core_i/id_stage_i/mult_operand_b_ex_o_reg[2]/QN
+                                0.13           0.23          -0.10  (VIOLATED) 
+
+   core_i/mult_operand_b_ex[0]
+                                0.13           0.23          -0.10  (VIOLATED) 
+     PIN : core_i/id_stage_i/mult_operand_b_ex_o_reg[0]/QN
+                                0.13           0.23          -0.10  (VIOLATED) 
+
+   core_i/mult_operand_b_ex[5]
+                                0.13           0.22          -0.10  (VIOLATED) 
+     PIN : core_i/id_stage_i/mult_operand_b_ex_o_reg[5]/QN
+                                0.13           0.22          -0.10  (VIOLATED) 
+
+   core_i/mult_operand_b_ex[3]
+                                0.13           0.22          -0.10  (VIOLATED) 
+     PIN : core_i/id_stage_i/mult_operand_b_ex_o_reg[3]/QN
+                                0.13           0.22          -0.10  (VIOLATED) 
+
+   core_i/mult_operand_b_ex[7]
+                                0.13           0.22          -0.10  (VIOLATED) 
+     PIN : core_i/id_stage_i/mult_operand_b_ex_o_reg[7]/QN
+                                0.13           0.22          -0.10  (VIOLATED) 
+
+   core_i/mult_operand_b_ex[11]
+                                0.13           0.22          -0.10  (VIOLATED) 
+     PIN : core_i/id_stage_i/mult_operand_b_ex_o_reg[11]/QN
+                                0.13           0.22          -0.10  (VIOLATED) 
+
+   core_i/ctmn_26900            0.08           0.17          -0.09  (VIOLATED) 
+     PIN : core_i/if_stage_i/prefetch_buffer_i/instruction_obi_i/state_q_reg/Q
+                                0.08           0.17          -0.09  (VIOLATED) 
+
+   core_i/mult_operand_b_ex[4]
+                                0.13           0.22          -0.09  (VIOLATED) 
+     PIN : core_i/id_stage_i/mult_operand_b_ex_o_reg[4]/QN
+                                0.13           0.22          -0.09  (VIOLATED) 
+
+   core_i/N4718                 0.07           0.16          -0.09  (VIOLATED) 
+     PIN : core_i/A5264/Y       0.07           0.16          -0.09  (VIOLATED) 
+
+   core_i/mult_operand_b_ex[9]
+                                0.13           0.22          -0.09  (VIOLATED) 
+     PIN : core_i/id_stage_i/mult_operand_b_ex_o_reg[9]/QN
+                                0.13           0.22          -0.09  (VIOLATED) 
+
+   core_i/mult_operand_b_ex[6]
+                                0.13           0.21          -0.09  (VIOLATED) 
+     PIN : core_i/id_stage_i/mult_operand_b_ex_o_reg[6]/QN
+                                0.13           0.21          -0.09  (VIOLATED) 
+
+   core_i/mult_operand_b_ex[8]
+                                0.13           0.21          -0.09  (VIOLATED) 
+     PIN : core_i/id_stage_i/mult_operand_b_ex_o_reg[8]/QN
+                                0.13           0.21          -0.09  (VIOLATED) 
+
+   core_i/mult_operand_b_ex[10]
+                                0.13           0.21          -0.09  (VIOLATED) 
+     PIN : core_i/id_stage_i/mult_operand_b_ex_o_reg[10]/QN
+                                0.13           0.21          -0.09  (VIOLATED) 
+
+   core_i/mult_operand_b_ex[14]
+                                0.13           0.20          -0.08  (VIOLATED) 
+     PIN : core_i/id_stage_i/mult_operand_b_ex_o_reg[14]/QN
+                                0.13           0.20          -0.08  (VIOLATED) 
+
+   core_i/mult_operand_b_ex[12]
+                                0.13           0.20          -0.07  (VIOLATED) 
+     PIN : core_i/id_stage_i/mult_operand_b_ex_o_reg[12]/QN
+                                0.13           0.20          -0.07  (VIOLATED) 
+
+   core_i/mult_operand_b_ex[13]
+                                0.13           0.19          -0.07  (VIOLATED) 
+     PIN : core_i/id_stage_i/mult_operand_b_ex_o_reg[13]/QN
+                                0.13           0.19          -0.07  (VIOLATED) 
+
+   core_i/ctmn_25573            0.10           0.16          -0.07  (VIOLATED) 
+     PIN : core_i/ctmi_30266/Y
+                                0.10           0.16          -0.07  (VIOLATED) 
+
+   core_i/N5316                 0.19           0.25          -0.06  (VIOLATED) 
+     PIN : core_i/A5871/Y       0.19           0.25          -0.06  (VIOLATED) 
+
+   core_i/ctmn_26995            0.10           0.16          -0.06  (VIOLATED) 
+     PIN : core_i/ctmi_4450/Y
+                                0.10           0.16          -0.06  (VIOLATED) 
+
+   core_i/ex_stage_i/N100       0.19           0.25          -0.06  (VIOLATED) 
+     PIN : core_i/ctmi_32869/Y
+                                0.19           0.25          -0.06  (VIOLATED) 
+
+   core_i/id_stage_i/ctmn_23194
+                                0.10           0.15          -0.06  (VIOLATED) 
+     PIN : core_i/id_stage_i/ctmi_27543/Y
+                                0.10           0.15          -0.06  (VIOLATED) 
+
+   core_i/mult_operand_b_ex[15]
+                                0.13           0.18          -0.05  (VIOLATED) 
+     PIN : core_i/id_stage_i/mult_operand_b_ex_o_reg[15]/QN
+                                0.13           0.18          -0.05  (VIOLATED) 
+
+   core_i/ex_stage_i/N97        0.19           0.24          -0.05  (VIOLATED) 
+     PIN : core_i/A2378/Y       0.19           0.24          -0.05  (VIOLATED) 
+
+   core_i/N4028                 0.10           0.15          -0.05  (VIOLATED) 
+     PIN : core_i/A7490/Y       0.10           0.15          -0.05  (VIOLATED) 
+
+   core_i/mult_operand_b_ex[17]
+                                0.13           0.17          -0.05  (VIOLATED) 
+     PIN : core_i/id_stage_i/mult_operand_b_ex_o_reg[17]/QN
+                                0.13           0.17          -0.05  (VIOLATED) 
+
+   core_i/ex_stage_i/N103       0.19           0.24          -0.05  (VIOLATED) 
+     PIN : core_i/ctmi_32911/Y
+                                0.19           0.24          -0.05  (VIOLATED) 
+
+   core_i/N5338                 0.10           0.14          -0.05  (VIOLATED) 
+     PIN : core_i/A7781/Y       0.10           0.14          -0.05  (VIOLATED) 
+
+   core_i/mult_operand_b_ex[16]
+                                0.13           0.17          -0.04  (VIOLATED) 
+     PIN : core_i/id_stage_i/mult_operand_b_ex_o_reg[16]/QN
+                                0.13           0.17          -0.04  (VIOLATED) 
+
+   core_i/N3956                 0.10           0.14          -0.04  (VIOLATED) 
+     PIN : core_i/A9650/Y       0.10           0.14          -0.04  (VIOLATED) 
+
+   core_i/mult_operand_b_ex[19]
+                                0.13           0.17          -0.04  (VIOLATED) 
+     PIN : core_i/id_stage_i/mult_operand_b_ex_o_reg[19]/QN
+                                0.13           0.17          -0.04  (VIOLATED) 
+
+   core_i/ctmn_27320            0.10           0.14          -0.04  (VIOLATED) 
+     PIN : core_i/ctmi_4502/Y
+                                0.10           0.14          -0.04  (VIOLATED) 
+
+   core_i/mult_operand_b_ex[18]
+                                0.13           0.16          -0.04  (VIOLATED) 
+     PIN : core_i/id_stage_i/mult_operand_b_ex_o_reg[18]/QN
+                                0.13           0.16          -0.04  (VIOLATED) 
+
+   core_i/ex_stage_i/N89        0.19           0.23          -0.04  (VIOLATED) 
+     PIN : core_i/ctmi_32716/Y
+                                0.19           0.23          -0.04  (VIOLATED) 
+
+   core_i/N4444                 0.20           0.23          -0.04  (VIOLATED) 
+     PIN : core_i/A5079/Y       0.20           0.23          -0.04  (VIOLATED) 
+
+   core_i/N4457                 0.20           0.23          -0.04  (VIOLATED) 
+     PIN : core_i/A5088/Y       0.20           0.23          -0.04  (VIOLATED) 
+
+   core_i/N4455                 0.20           0.23          -0.04  (VIOLATED) 
+     PIN : core_i/A5086/Y       0.20           0.23          -0.04  (VIOLATED) 
+
+   core_i/ex_stage_i/N101       0.19           0.22          -0.04  (VIOLATED) 
+     PIN : core_i/ctmi_32884/Y
+                                0.19           0.22          -0.04  (VIOLATED) 
+
+   core_i/N5319                 0.19           0.22          -0.04  (VIOLATED) 
+     PIN : core_i/A5885/Y       0.19           0.22          -0.04  (VIOLATED) 
+
+   core_i/ex_stage_i/mult_i/N5789
+                                0.10           0.13          -0.04  (VIOLATED) 
+     PIN : core_i/ex_stage_i/mult_i/A8151/Y
+                                0.10           0.13          -0.04  (VIOLATED) 
+
+   core_i/N4443                 0.20           0.23          -0.03  (VIOLATED) 
+     PIN : core_i/A5078/Y       0.20           0.23          -0.03  (VIOLATED) 
+
+   core_i/mult_operand_b_ex[24]
+                                0.13           0.16          -0.03  (VIOLATED) 
+     PIN : core_i/id_stage_i/mult_operand_b_ex_o_reg[24]/QN
+                                0.13           0.16          -0.03  (VIOLATED) 
+
+   core_i/ctmn_26299            0.10           0.13          -0.03  (VIOLATED) 
+     PIN : core_i/ctmi_31091/Y
+                                0.10           0.13          -0.03  (VIOLATED) 
+
+   core_i/ex_stage_i/mult_i/N5793
+                                0.10           0.13          -0.03  (VIOLATED) 
+     PIN : core_i/ex_stage_i/mult_i/A8153/Y
+                                0.10           0.13          -0.03  (VIOLATED) 
+
+   core_i/ex_stage_i/N92        0.19           0.22          -0.03  (VIOLATED) 
+     PIN : core_i/A2372/Y       0.19           0.22          -0.03  (VIOLATED) 
+
+   core_i/ctmn_27277            0.11           0.14          -0.03  (VIOLATED) 
+     PIN : core_i/ex_stage_i/alu_i/alu_div_i/RemSel_SP_reg/QN
+                                0.11           0.14          -0.03  (VIOLATED) 
+
+   core_i/ex_stage_i/mult_i/N5750
+                                0.10           0.13          -0.03  (VIOLATED) 
+     PIN : core_i/ex_stage_i/mult_i/A8125/Y
+                                0.10           0.13          -0.03  (VIOLATED) 
+
+   core_i/ex_stage_i/mult_i/ctmn_4364
+                                0.10           0.13          -0.03  (VIOLATED) 
+     PIN : core_i/ex_stage_i/mult_i/ctmi_5102/Y
+                                0.10           0.13          -0.03  (VIOLATED) 
+
+   core_i/N5318                 0.19           0.22          -0.03  (VIOLATED) 
+     PIN : core_i/A5884/Y       0.19           0.22          -0.03  (VIOLATED) 
+
+   core_i/mult_operand_b_ex[20]
+                                0.13           0.15          -0.03  (VIOLATED) 
+     PIN : core_i/id_stage_i/mult_operand_b_ex_o_reg[20]/QN
+                                0.13           0.15          -0.03  (VIOLATED) 
+
+   core_i/N4387                 0.20           0.22          -0.03  (VIOLATED) 
+     PIN : core_i/A5048/Y       0.20           0.22          -0.03  (VIOLATED) 
+
+   core_i/ex_stage_i/N95        0.19           0.21          -0.03  (VIOLATED) 
+     PIN : core_i/ctmi_32802/Y
+                                0.19           0.21          -0.03  (VIOLATED) 
+
+   core_i/alu_operator_ex[0]
+                                0.08           0.10          -0.03  (VIOLATED) 
+     PIN : core_i/id_stage_i/alu_operator_ex_o_reg[0]/Q
+                                0.08           0.10          -0.03  (VIOLATED) 
+
+   core_i/ctmn_26994            0.10           0.12          -0.03  (VIOLATED) 
+     PIN : core_i/ctmi_4449/Y
+                                0.10           0.12          -0.03  (VIOLATED) 
+
+   core_i/N4460                 0.20           0.22          -0.02  (VIOLATED) 
+     PIN : core_i/A5090/Y       0.20           0.22          -0.02  (VIOLATED) 
+
+   core_i/ex_stage_i/N86        0.19           0.21          -0.02  (VIOLATED) 
+     PIN : core_i/ctmi_32670/Y
+                                0.19           0.21          -0.02  (VIOLATED) 
+
+   core_i/ex_stage_i/mult_i/N5751
+                                0.10           0.12          -0.02  (VIOLATED) 
+     PIN : core_i/ex_stage_i/mult_i/A8126/Y
+                                0.10           0.12          -0.02  (VIOLATED) 
+
+   core_i/alu_operator_ex[1]
+                                0.08           0.10          -0.02  (VIOLATED) 
+     PIN : core_i/id_stage_i/alu_operator_ex_o_reg[1]/Q
+                                0.08           0.10          -0.02  (VIOLATED) 
+
+   core_i/N4318                 0.20           0.22          -0.02  (VIOLATED) 
+     PIN : core_i/A5003/Y       0.20           0.22          -0.02  (VIOLATED) 
+
+   core_i/mult_operand_b_ex[21]
+                                0.13           0.15          -0.02  (VIOLATED) 
+     PIN : core_i/id_stage_i/mult_operand_b_ex_o_reg[21]/QN
+                                0.13           0.15          -0.02  (VIOLATED) 
+
+   core_i/N4328                 0.20           0.22          -0.02  (VIOLATED) 
+     PIN : core_i/A5008/Y       0.20           0.22          -0.02  (VIOLATED) 
+
+   core_i/ctmn_25551            0.10           0.11          -0.02  (VIOLATED) 
+     PIN : core_i/ctmi_4313/Y
+                                0.10           0.11          -0.02  (VIOLATED) 
+
+   core_i/ctmn_26358            0.07           0.09          -0.02  (VIOLATED) 
+     PIN : core_i/A2440/Y       0.07           0.09          -0.02  (VIOLATED) 
+
+   core_i/N4463                 0.20           0.21          -0.02  (VIOLATED) 
+     PIN : core_i/A5093/Y       0.20           0.21          -0.02  (VIOLATED) 
+
+   core_i/mult_operand_b_ex[22]
+                                0.13           0.14          -0.02  (VIOLATED) 
+     PIN : core_i/id_stage_i/mult_operand_b_ex_o_reg[22]/QN
+                                0.13           0.14          -0.02  (VIOLATED) 
+
+   core_i/mult_operand_b_ex[23]
+                                0.13           0.14          -0.02  (VIOLATED) 
+     PIN : core_i/id_stage_i/mult_operand_b_ex_o_reg[23]/QN
+                                0.13           0.14          -0.02  (VIOLATED) 
+
+   core_i/N5366                 0.19           0.20          -0.01  (VIOLATED) 
+     PIN : core_i/A5931/Y       0.19           0.20          -0.01  (VIOLATED) 
+
+   core_i/N4322                 0.20           0.21          -0.01  (VIOLATED) 
+     PIN : core_i/A5005/Y       0.20           0.21          -0.01  (VIOLATED) 
+
+   core_i/ex_stage_i/N79        0.19           0.20          -0.01  (VIOLATED) 
+     PIN : core_i/ctmi_32568/Y
+                                0.19           0.20          -0.01  (VIOLATED) 
+
+   core_i/N4458                 0.20           0.21          -0.01  (VIOLATED) 
+     PIN : core_i/A5089/Y       0.20           0.21          -0.01  (VIOLATED) 
+
+   core_i/N4456                 0.20           0.21          -0.01  (VIOLATED) 
+     PIN : core_i/A5087/Y       0.20           0.21          -0.01  (VIOLATED) 
+
+   core_i/N4462                 0.20           0.21          -0.01  (VIOLATED) 
+     PIN : core_i/A5092/Y       0.20           0.21          -0.01  (VIOLATED) 
+
+   core_i/N4466                 0.20           0.21          -0.01  (VIOLATED) 
+     PIN : core_i/A5096/Y       0.20           0.21          -0.01  (VIOLATED) 
+
+   core_i/N4333                 0.20           0.21          -0.01  (VIOLATED) 
+     PIN : core_i/A5011/Y       0.20           0.21          -0.01  (VIOLATED) 
+
+   core_i/N4320                 0.20           0.21          -0.01  (VIOLATED) 
+     PIN : core_i/A5004/Y       0.20           0.21          -0.01  (VIOLATED) 
+
+   core_i/ex_stage_i/N87        0.19           0.20          -0.01  (VIOLATED) 
+     PIN : core_i/A2357/Y       0.19           0.20          -0.01  (VIOLATED) 
+
+   core_i/N5326                 0.19           0.20          -0.01  (VIOLATED) 
+     PIN : core_i/A5892/Y       0.19           0.20          -0.01  (VIOLATED) 
+
+   core_i/ex_stage_i/N88        0.19           0.20          -0.01  (VIOLATED) 
+     PIN : core_i/ctmi_32696/Y
+                                0.19           0.20          -0.01  (VIOLATED) 
+
+   core_i/N4467                 0.20           0.20          -0.01  (VIOLATED) 
+     PIN : core_i/A5097/Y       0.20           0.20          -0.01  (VIOLATED) 
+
+   core_i/instr_rdata_id[31]
+                                0.19           0.20          -0.01  (VIOLATED) 
+     PIN : core_i/if_stage_i/instr_rdata_id_o_reg[31]/Q
+                                0.19           0.20          -0.01  (VIOLATED) 
+
+   core_i/N4403                 0.20           0.20          -0.01  (VIOLATED) 
+     PIN : core_i/A5056/Y       0.20           0.20          -0.01  (VIOLATED) 
+
+   core_i/ex_stage_i/N82        0.19           0.19          -0.01  (VIOLATED) 
+     PIN : core_i/ctmi_32614/Y
+                                0.19           0.19          -0.01  (VIOLATED) 
+
+   core_i/mult_operand_b_ex[25]
+                                0.13           0.13          -0.01  (VIOLATED) 
+     PIN : core_i/id_stage_i/mult_operand_b_ex_o_reg[25]/QN
+                                0.13           0.13          -0.01  (VIOLATED) 
+
+   core_i/N4401                 0.20           0.20          -0.00  (VIOLATED) 
+     PIN : core_i/A5055/Y       0.20           0.20          -0.00  (VIOLATED) 
+
+   core_i/N4461                 0.20           0.20          -0.00  (VIOLATED) 
+     PIN : core_i/A5091/Y       0.20           0.20          -0.00  (VIOLATED) 
+
+   core_i/alu_operand_a_ex[24]
+                                0.19           0.19          -0.00  (VIOLATED) 
+     PIN : core_i/id_stage_i/alu_operand_a_ex_o_reg[24]/Q
+                                0.19           0.19          -0.00  (VIOLATED) 
+
+   core_i/ex_stage_i/N83        0.19           0.19          -0.00  (VIOLATED) 
+     PIN : core_i/ctmi_32628/Y
+                                0.19           0.19          -0.00  (VIOLATED) 
+
+   core_i/N5362                 0.19           0.19          -0.00  (VIOLATED) 
+     PIN : core_i/A5929/Y       0.19           0.19          -0.00  (VIOLATED) 
+
+   core_i/N4442                 0.20           0.20          -0.00  (VIOLATED) 
+     PIN : core_i/A5077/Y       0.20           0.20          -0.00  (VIOLATED) 
+
+   core_i/N5364                 0.19           0.19          -0.00  (VIOLATED) 
+     PIN : core_i/A5930/Y       0.19           0.19          -0.00  (VIOLATED) 
+
+   core_i/alu_operand_a_ex[18]
+                                0.19           0.19          -0.00  (VIOLATED) 
+     PIN : core_i/id_stage_i/alu_operand_a_ex_o_reg[18]/Q
+                                0.19           0.19          -0.00  (VIOLATED) 
+
+  ---------------------------------------------------------------------------
+   Number of max_transition violation(s): 95
+
+   Total number of violation(s): 154
+1

@@ -1,0 +1,232 @@
+****************************************
+Report : qor
+Design : cv32e40p_top
+Version: X-2025.06-SP3
+Date   : Thu Nov 26 16:59:37 2026
+****************************************
+
+
+Scenario           'ff_scenario'
+Timing Path Group  '**in2reg_default**'
+----------------------------------------
+Levels of Logic:                     14
+Critical Path Length:              2.81
+Critical Path Slack:               2.16
+Critical Path Clk Period:          5.00
+Total Negative Slack:              0.00
+No. of Violating Paths:               0
+Worst Hold Violation:              0.00
+Total Hold Violation:              0.00
+No. of Hold Violations:               0
+----------------------------------------
+
+Scenario           'ff_scenario'
+Timing Path Group  '**reg2out_default**'
+----------------------------------------
+Levels of Logic:                     22
+Critical Path Length:              0.77
+Critical Path Slack:               1.23
+Critical Path Clk Period:          5.00
+Total Negative Slack:              0.00
+No. of Violating Paths:               0
+Worst Hold Violation:              0.00
+Total Hold Violation:              0.00
+No. of Hold Violations:               0
+----------------------------------------
+
+Scenario           'ff_scenario'
+Timing Path Group  '**in2out_default**'
+----------------------------------------
+Levels of Logic:                     11
+Critical Path Length:              0.92
+Critical Path Slack:               1.08
+Critical Path Clk Period:          5.00
+Total Negative Slack:              0.00
+No. of Violating Paths:               0
+Worst Hold Violation:              0.00
+Total Hold Violation:              0.00
+No. of Hold Violations:               0
+----------------------------------------
+
+Scenario           'ff_scenario'
+Timing Path Group  'clk_i'
+----------------------------------------
+Levels of Logic:                     53
+Critical Path Length:              1.51
+Critical Path Slack:               3.45
+Critical Path Clk Period:          5.00
+Total Negative Slack:              0.00
+No. of Violating Paths:               0
+Worst Hold Violation:              0.00
+Total Hold Violation:              0.00
+No. of Hold Violations:               0
+----------------------------------------
+
+Scenario           'tt_scenario'
+Timing Path Group  '**in2reg_default**'
+----------------------------------------
+Levels of Logic:                     14
+Critical Path Length:              3.02
+Critical Path Slack:               1.92
+Critical Path Clk Period:          5.00
+Total Negative Slack:              0.00
+No. of Violating Paths:               0
+Worst Hold Violation:              0.00
+Total Hold Violation:              0.00
+No. of Hold Violations:               0
+----------------------------------------
+
+Scenario           'tt_scenario'
+Timing Path Group  '**reg2out_default**'
+----------------------------------------
+Levels of Logic:                     22
+Critical Path Length:              1.29
+Critical Path Slack:               0.71
+Critical Path Clk Period:          5.00
+Total Negative Slack:              0.00
+No. of Violating Paths:               0
+Worst Hold Violation:              0.00
+Total Hold Violation:              0.00
+No. of Hold Violations:               0
+----------------------------------------
+
+Scenario           'tt_scenario'
+Timing Path Group  '**in2out_default**'
+----------------------------------------
+Levels of Logic:                     11
+Critical Path Length:              1.20
+Critical Path Slack:               0.80
+Critical Path Clk Period:          5.00
+Total Negative Slack:              0.00
+No. of Violating Paths:               0
+Worst Hold Violation:              0.00
+Total Hold Violation:              0.00
+No. of Hold Violations:               0
+----------------------------------------
+
+Scenario           'tt_scenario'
+Timing Path Group  'clk_i'
+----------------------------------------
+Levels of Logic:                     52
+Critical Path Length:              2.59
+Critical Path Slack:               2.35
+Critical Path Clk Period:          5.00
+Total Negative Slack:              0.00
+No. of Violating Paths:               0
+Worst Hold Violation:              0.00
+Total Hold Violation:              0.00
+No. of Hold Violations:               0
+----------------------------------------
+
+Scenario           'ss_scenario'
+Timing Path Group  '**in2reg_default**'
+----------------------------------------
+Levels of Logic:                     14
+Critical Path Length:              3.42
+Critical Path Slack:               1.47
+Critical Path Clk Period:          5.00
+Total Negative Slack:              0.00
+No. of Violating Paths:               0
+Worst Hold Violation:              0.00
+Total Hold Violation:              0.00
+No. of Hold Violations:               0
+----------------------------------------
+
+Scenario           'ss_scenario'
+Timing Path Group  '**reg2out_default**'
+----------------------------------------
+Levels of Logic:                     22
+Critical Path Length:              2.25
+Critical Path Slack:              -0.25
+Critical Path Clk Period:          5.00
+Total Negative Slack:             -5.46
+No. of Violating Paths:              31
+Worst Hold Violation:              0.00
+Total Hold Violation:              0.00
+No. of Hold Violations:               0
+----------------------------------------
+
+Scenario           'ss_scenario'
+Timing Path Group  '**in2out_default**'
+----------------------------------------
+Levels of Logic:                     11
+Critical Path Length:              1.73
+Critical Path Slack:               0.27
+Critical Path Clk Period:          5.00
+Total Negative Slack:              0.00
+No. of Violating Paths:               0
+Worst Hold Violation:              0.00
+Total Hold Violation:              0.00
+No. of Hold Violations:               0
+----------------------------------------
+
+Scenario           'ss_scenario'
+Timing Path Group  'clk_i'
+----------------------------------------
+Levels of Logic:                     52
+Critical Path Length:              4.49
+Critical Path Slack:               0.40
+Critical Path Clk Period:          5.00
+Total Negative Slack:              0.00
+No. of Violating Paths:               0
+Worst Hold Violation:              0.00
+Total Hold Violation:              0.00
+No. of Hold Violations:               0
+----------------------------------------
+
+
+Cell Count
+----------------------------------------
+Hierarchical Cell Count:              2
+Hierarchical Port Count:            785
+Leaf Cell Count:                  10551
+Buf/Inv Cell Count:                 576
+Buf Cell Count:                       2
+Inv Cell Count:                     574
+Combinational Cell Count:          8343
+   Single-bit Isolation Cell Count:                        0
+   Multi-bit Isolation Cell Count:                         0
+   Isolation Cell Banking Ratio:                           0.00%
+   Single-bit Level Shifter Cell Count:                    0
+   Multi-bit Level Shifter Cell Count:                     0
+   Level Shifter Cell Banking Ratio:                       0.00%
+   Single-bit ELS Cell Count:                              0
+   Multi-bit ELS Cell Count:                               0
+   ELS Cell Banking Ratio:                                 0.00%
+Sequential Cell Count:             2208
+   Integrated Clock-Gating Cell Count:                     78
+   Sequential Macro Cell Count:                            0
+   Single-bit Sequential Cell Count:                       2130
+   Multi-bit Sequential Cell Count:                        0
+   Sequential Cell Banking Ratio:                          0.00%
+   BitsPerflop:                                            1.00
+Macro Count:                          0
+----------------------------------------
+
+
+Area
+----------------------------------------
+Combinational Area:            25599.93
+Noncombinational Area:         20932.82
+Buf/Inv Area:                    910.34
+Total Buffer Area:                 4.07
+Total Inverter Area:             906.28
+Macro/Black Box Area:              0.00
+Net Area:                             0
+Net XLength:                  189419.36
+Net YLength:                  198712.53
+----------------------------------------
+Cell Area (netlist):                          46532.75
+Cell Area (netlist and physical only):        46532.75
+Net Length:                   388131.89
+
+
+Design Rules
+----------------------------------------
+Total Number of Nets:             11680
+Nets with Violations:               691
+Max Trans Violations:                95
+Max Cap Violations:                 691
+----------------------------------------
+
+1

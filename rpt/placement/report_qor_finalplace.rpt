@@ -1,0 +1,33 @@
+****************************************
+Report : qor
+        -summary
+Design : cv32e40p_top
+Version: X-2025.06-SP3
+Date   : Tue Nov  3 17:11:19 2026
+****************************************
+Information: The stitching and editing of coupling caps is turned OFF for design 'cv32e40p_top.dlib:floorplan.design'. (TIM-125)
+Information: Design Average RC for design floorplan  (NEX-011)
+Information: r = 1.785501 ohm/um, via_r = 0.458011 ohm/cut, c = 0.082851 ff/um, cc = 0.000000 ff/um (X dir) (NEX-017)
+Information: r = 1.657745 ohm/um, via_r = 0.576365 ohm/cut, c = 0.100819 ff/um, cc = 0.000000 ff/um (Y dir) (NEX-017)
+Information: The RC mode used is VR for design 'cv32e40p_top'. (NEX-022)
+Information: Update timing completed net estimation for all the timing graph nets (TIM-111)
+Information: Net estimation statistics: timing graph nets = 16876, routed nets = 0, across physical hierarchy nets = 0, parasitics cached nets = 16876, delay annotated nets = 0, parasitics annotated nets = 0, multi-voltage nets = 351. (TIM-112)
+
+Timing
+---------------------------------------------------------------------------
+Context                                 WNS            TNS            NVE
+---------------------------------------------------------------------------
+tt_scenario        (Setup)             0.48           0.00              0
+ss_scenario        (Setup)            -1.54        -552.65           1656
+Design             (Setup)            -1.54        -552.65           1656
+
+ff_scenario        (Hold)              0.10           0.00              0
+Design             (Hold)              0.10           0.00              0
+---------------------------------------------------------------------------
+
+Miscellaneous
+---------------------------------------------------------------------------
+Cell Area (netlist):                          56396.08
+Cell Area (netlist and physical only):        56396.08
+Nets with DRC Violations:      273
+1

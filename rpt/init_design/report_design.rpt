@@ -1,0 +1,75 @@
+****************************************
+Report : design
+Design : cv32e40p_top
+Version: X-2025.06-SP3
+Date   : Thu Nov 26 16:59:37 2026
+****************************************
+
+Total number of std cells in library : 291
+Total number of dont_use lib cells   : 10
+Total number of dont_touch lib cells : 10
+Total number of buffers              : 11
+Total number of inverters            : 15
+Total number of flip-flops           : 106
+Total number of latches              : 12
+Total number of ICGs                 : 12
+
+Cell Instance Type  Count         Area
+--------------------------------------
+TOTAL LEAF CELLS    10551    46532.750
+unit                10551    46532.750
+Standard cells      10551    46532.750
+unit                10551    46532.750
+Hard macro cells        0        0.000
+unit                10551    46532.750
+Soft macro cells        0        0.000
+unit                10551    46532.750
+Always on cells         0        0.000
+unit                10551    46532.750
+Physical only           0        0.000
+unit                10551    46532.750
+Fixed cells             0        0.000
+unit                10551    46532.750
+Moveable cells      10551    46532.750
+unit                10551    46532.750
+Placed cells        10551    46532.750
+unit                10551    46532.750
+Sequential           2208    20932.825
+unit                10551    46532.750
+Buffer/inverter       576      910.344
+unit                10551    46532.750
+ICG cells              78      455.934
+unit                10551    46532.750
+
+Logic Hierarchies                    : 2
+Design Masters count                 : 43
+Total Flat nets count                : 11680
+Total FloatingNets count             : 5
+Total no of Ports                    : 381
+Number of Master Clocks in design    : 1
+Number of Generated Clocks in design : 0
+Number of Path Groups in design      : 7 (1 of them Non Default)
+Number of Scan Chains in design      : 0
+List of Modes                        : func
+List of Corners                      : best_case, typical_case, worst_case
+List of Scenarios                    : ff_scenario, tt_scenario, ss_scenario
+
+Core Area                            : 66378.346
+Chip Area                            : 72705.706
+Total Site Row Area                  : 66378.346
+Number of Blockages                  : 0
+Total area of Blockages              : 0.000
+Number of Power Domains              : 1
+Number of Voltage Areas              : 1
+Number of Group Bounds               : 0
+Number of Exclusive MoveBounds       : 0
+Number of Hard or Soft MoveBounds    : 0
+Number of Multibit Registers         : 0
+Number of Multibit LS/ISO Cells      : 0
+Number of Top Level RP Groups        : 0
+Number of Tech Layers                : 71 (61 of them have unknown routing dir.)
+
+Total wire length                    : 0.00 micron
+Total number of wires                : 0
+Total number of contacts             : 0
+1
