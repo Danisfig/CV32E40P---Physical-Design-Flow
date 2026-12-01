@@ -2,7 +2,7 @@
 Report : design
 Design : cv32e40p_top
 Version: X-2025.06-SP3
-Date   : Thu Nov 26 16:59:37 2026
+Date   : Tue Dec  1 15:59:24 2026
 ****************************************
 
 Total number of std cells in library : 291
@@ -16,34 +16,34 @@ Total number of ICGs                 : 12
 
 Cell Instance Type  Count         Area
 --------------------------------------
-TOTAL LEAF CELLS    10551    46532.750
-unit                10551    46532.750
-Standard cells      10551    46532.750
-unit                10551    46532.750
+TOTAL LEAF CELLS    10553    46490.308
+unit                10553    46490.308
+Standard cells      10553    46490.308
+unit                10553    46490.308
 Hard macro cells        0        0.000
-unit                10551    46532.750
+unit                10553    46490.308
 Soft macro cells        0        0.000
-unit                10551    46532.750
+unit                10553    46490.308
 Always on cells         0        0.000
-unit                10551    46532.750
+unit                10553    46490.308
 Physical only           0        0.000
-unit                10551    46532.750
+unit                10553    46490.308
 Fixed cells             0        0.000
-unit                10551    46532.750
-Moveable cells      10551    46532.750
-unit                10551    46532.750
-Placed cells        10551    46532.750
-unit                10551    46532.750
+unit                10553    46490.308
+Moveable cells      10553    46490.308
+unit                10553    46490.308
+Placed cells        10553    46490.308
+unit                10553    46490.308
 Sequential           2208    20932.825
-unit                10551    46532.750
-Buffer/inverter       576      910.344
-unit                10551    46532.750
+unit                10553    46490.308
+Buffer/inverter       567      896.620
+unit                10553    46490.308
 ICG cells              78      455.934
-unit                10551    46532.750
+unit                10553    46490.308
 
 Logic Hierarchies                    : 2
-Design Masters count                 : 43
-Total Flat nets count                : 11680
+Design Masters count                 : 45
+Total Flat nets count                : 11698
 Total FloatingNets count             : 5
 Total no of Ports                    : 381
 Number of Master Clocks in design    : 1
@@ -54,9 +54,9 @@ List of Modes                        : func
 List of Corners                      : best_case, typical_case, worst_case
 List of Scenarios                    : ff_scenario, tt_scenario, ss_scenario
 
-Core Area                            : 66378.346
-Chip Area                            : 72705.706
-Total Site Row Area                  : 66378.346
+Core Area                            : 66339.208
+Chip Area                            : 72664.744
+Total Site Row Area                  : 66339.208
 Number of Blockages                  : 0
 Total area of Blockages              : 0.000
 Number of Power Domains              : 1

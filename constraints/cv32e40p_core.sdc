@@ -47,27 +47,28 @@ set out_delay_irq         [expr $clock_period * 0.25]
 set in_delay_early [expr $clock_period * 0.10] 
 
 # OBI inputs delays
-set in_delay_instr_gnt    [expr $clock_period * 0.80]
-set in_delay_instr_rvalid [expr $clock_period * 0.80]
-set in_delay_instr_rdata  [expr $clock_period * 0.80]
+set in_delay_instr_gnt    [expr $clock_period * 0.40]
+set in_delay_instr_rvalid [expr $clock_period * 0.40]
+set in_delay_instr_rdata  [expr $clock_period * 0.40]
 
-set in_delay_data_gnt     [expr $clock_period * 0.80]
-set in_delay_data_rvalid  [expr $clock_period * 0.80]
-set in_delay_data_rdata   [expr $clock_period * 0.80]
+set in_delay_data_gnt     [expr $clock_period * 0.40]
+set in_delay_data_rvalid  [expr $clock_period * 0.40]
+set in_delay_data_rdata   [expr $clock_period * 0.40]
 
 # OBI outputs delays
-set out_delay_instr_req  [expr $clock_period * 0.60]
-set out_delay_instr_addr [expr $clock_period * 0.60]
+set out_delay_instr_req  [expr $clock_period * 0.40]
+set out_delay_instr_addr [expr $clock_period * 0.40]
 
-set out_delay_data_req   [expr $clock_period * 0.60]
-set out_delay_data_we    [expr $clock_period * 0.60]
-set out_delay_data_be    [expr $clock_period * 0.60]
-set out_delay_data_addr  [expr $clock_period * 0.60]
-set out_delay_data_wdata [expr $clock_period * 0.60]
+set out_delay_data_req   [expr $clock_period * 0.40]
+set out_delay_data_we    [expr $clock_period * 0.40]
+set out_delay_data_be    [expr $clock_period * 0.40]
+set out_delay_data_addr  [expr $clock_period * 0.40]
+set out_delay_data_wdata [expr $clock_period * 0.40]
 
 # I/O delays for non RISC-V Bus Interface ports
 set in_delay_other       [expr $clock_period * 0.10]
-set out_delay_other      [expr $clock_period * 0.60]
+set out_delay_other      [expr $clock_period * 0.40]
+
 
 # core_sleep_o output delay
 set out_delay_core_sleep [expr $clock_period * 0.25]

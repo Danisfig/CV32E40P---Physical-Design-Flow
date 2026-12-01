@@ -2,7 +2,7 @@
 # SINTESE LOGICA #######################################################################
 ########################################################################################
 set_lib_cell_purpose -exclude optimization [get_lib_cells {*/*X0_LVT */*X1_LVT}]
-
+set_lib_cell_purpose -exclude optimization [get_lib_cells */MUX41X*_LVT]
 
 compile_fusion -to logic_opto
 

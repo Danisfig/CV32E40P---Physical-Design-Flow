@@ -3,7 +3,7 @@ Report : qor
         -summary
 Design : cv32e40p_top
 Version: X-2025.06-SP3
-Date   : Thu Nov 26 16:59:38 2026
+Date   : Tue Dec  1 15:59:25 2026
 ****************************************
 
 Timing
@@ -11,9 +11,9 @@ Timing
 Context                                 WNS            TNS            NVE
 ---------------------------------------------------------------------------
 ff_scenario        (Setup)             1.08           0.00              0
-tt_scenario        (Setup)             0.71           0.00              0
-ss_scenario        (Setup)            -0.25          -5.46             31
-Design             (Setup)            -0.25          -5.46             31
+tt_scenario        (Setup)             0.97           0.00              0
+ss_scenario        (Setup)             0.24           0.00              0
+Design             (Setup)             0.24           0.00              0
 
 ff_scenario        (Hold)              0.04           0.00              0
 tt_scenario        (Hold)              0.08           0.00              0
@@ -23,7 +23,7 @@ Design             (Hold)              0.04           0.00              0
 
 Miscellaneous
 ---------------------------------------------------------------------------
-Cell Area (netlist):                          46532.75
-Cell Area (netlist and physical only):        46532.75
-Nets with DRC Violations:      691
+Cell Area (netlist):                          46490.31
+Cell Area (netlist and physical only):        46490.31
+Nets with DRC Violations:      796
 1

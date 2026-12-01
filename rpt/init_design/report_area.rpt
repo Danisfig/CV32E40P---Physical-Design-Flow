@@ -2,22 +2,22 @@
 Report : area
 Design : cv32e40p_top
 Version: X-2025.06-SP3
-Date   : Thu Nov 26 16:59:38 2026
+Date   : Tue Dec  1 15:59:25 2026
 ****************************************
 
 Number of ports:                         1166
-Number of nets:                         12167
-Number of cells:                        10551
-Number of combinational cells:           8343
+Number of nets:                         12185
+Number of cells:                        10553
+Number of combinational cells:           8345
 Number of sequential cells:              2208
 Number of macros/black boxes:               0
-Number of buf/inv:                        576
-Number of references:                      43
+Number of buf/inv:                        567
+Number of references:                      45
 
-Combinational area:                  25599.93
-Buf/Inv area:                          910.34
+Combinational area:                  25557.48
+Buf/Inv area:                          896.62
 Noncombinational area:               20932.82
 Macro/Black Box area:                    0.00
 
-Total cell area:                     46532.75
+Total cell area:                     46490.31
 1

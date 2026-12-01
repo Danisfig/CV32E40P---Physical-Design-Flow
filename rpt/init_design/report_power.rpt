@@ -3,7 +3,7 @@ Report : power
         -significant_digits 2
 Design : cv32e40p_top
 Version: X-2025.06-SP3
-Date   : Thu Nov 26 16:59:38 2026
+Date   : Tue Dec  1 15:59:25 2026
 ****************************************
 Information: Activity propagation will be performed for scenario tt_scenario.
 Information: Doing activity propagation for mode 'func' and corner 'typical_case' with effort level 'medium'. (POW-024)
@@ -31,21 +31,21 @@ scaling for leakage power
 Supply nets:
 VDD (power) probability 1.00 (default)
 VSS (ground) probability 1.00 (default)
-Warning: Power table extrapolation (extrapolation mode) for port A3 on cell core_i/ctmi_32980 for parameter Tinp. Lowest table value = 0.016000, highest table value = 1.024000, value = 0.000839 (POW-046)
-Warning: Power table extrapolation (extrapolation mode) for port Y on cell core_i/ctmi_32980 for parameter Tinp. Lowest table value = 0.016000, highest table value = 1.024000, value = 0.000839 (POW-046)
-Warning: Power table extrapolation (extrapolation mode) for port D on cell core_i/ex_stage_i/mult_i/mulh_CS_reg[2] for parameter Tinp. Lowest table value = inf, highest table value = inf, value = 0.015297 (POW-046)
+Warning: Power table extrapolation (extrapolation mode) for port A3 on cell core_i/ctmi_32981 for parameter Tinp. Lowest table value = 0.016000, highest table value = 1.024000, value = 0.000954 (POW-046)
+Warning: Power table extrapolation (extrapolation mode) for port Y on cell core_i/ctmi_32981 for parameter Tinp. Lowest table value = 0.016000, highest table value = 1.024000, value = 0.000954 (POW-046)
+Warning: Power table extrapolation (extrapolation mode) for port D on cell core_i/ex_stage_i/mult_i/mulh_CS_reg[2] for parameter Tinp. Lowest table value = inf, highest table value = inf, value = 0.014572 (POW-046)
 Warning: Power table extrapolation (extrapolation mode) for port CLK on cell core_i/ex_stage_i/mult_i/mulh_CS_reg[2] for parameter Tinp. Lowest table value = 0.016000, highest table value = 1.024000, value = 0.000000 (POW-046)
 Warning: Power table extrapolation (extrapolation mode) for port RSTB on cell core_i/ex_stage_i/mult_i/mulh_CS_reg[2] for parameter Tinp. Lowest table value = 0.016000, highest table value = 1.024000, value = 0.000000 (POW-046)
 Warning: Power table extrapolation (extrapolation mode) for port Q on cell core_i/ex_stage_i/mult_i/mulh_CS_reg[2] for parameter Tinp. Lowest table value = 0.016000, highest table value = 1.024000, value = 0.000000 (POW-046)
 Warning: Power table extrapolation (extrapolation mode) for port QN on cell core_i/ex_stage_i/mult_i/mulh_CS_reg[2] for parameter Tinp. Lowest table value = 0.016000, highest table value = 1.024000, value = 0.000000 (POW-046)
-Warning: Power table extrapolation (extrapolation mode) for port A4 on cell core_i/ex_stage_i/mult_i/ctmi_5153 for parameter Tinp. Lowest table value = 0.016000, highest table value = 1.024000, value = 0.013618 (POW-046)
-Warning: Power table extrapolation (extrapolation mode) for port D on cell core_i/ex_stage_i/mult_i/mulh_CS_reg[0] for parameter Tinp. Lowest table value = inf, highest table value = inf, value = 0.014973 (POW-046)
-Warning: Power table extrapolation (extrapolation mode) for port CLK on cell core_i/ex_stage_i/mult_i/mulh_CS_reg[0] for parameter Tinp. Lowest table value = 0.016000, highest table value = 1.024000, value = 0.000000 (POW-046)
+Warning: Power table extrapolation (extrapolation mode) for port Y on cell core_i/ex_stage_i/mult_i/ctmi_5097 for parameter Cout. Lowest table value = 0.000100, highest table value = 0.016000, value = 0.018891 (POW-046)
+Warning: Power table extrapolation (extrapolation mode) for port A4 on cell core_i/ex_stage_i/mult_i/ctmi_5155 for parameter Tinp. Lowest table value = 0.016000, highest table value = 1.024000, value = 0.013943 (POW-046)
+Warning: Power table extrapolation (extrapolation mode) for port D on cell core_i/ex_stage_i/mult_i/mulh_CS_reg[0] for parameter Tinp. Lowest table value = inf, highest table value = inf, value = 0.015335 (POW-046)
 Note - message 'POW-046' limit (10) exceeded. Remainder will be suppressed.
 Warning: Fall toggles on pin core_i/ex_stage_i/mult_i/mulh_carry_q_reg/QN are impossible given input states; converted to rise toggles. (POW-069)
 Warning: Fall toggles on pin core_i/cs_registers_i/gen_trigger_regs.tmatch_control_exec_q_reg/QN are impossible given input states; converted to rise toggles. (POW-069)
-Warning: Fall toggles on pin core_i/cs_registers_i/gen_trigger_regs.tmatch_value_q_reg[31]/QN are impossible given input states; converted to rise toggles. (POW-069)
 Warning: Fall toggles on pin core_i/ex_stage_i/alu_i/alu_div_i/RemSel_SP_reg/QN are impossible given input states; converted to rise toggles. (POW-069)
+Warning: Fall toggles on pin core_i/cs_registers_i/gen_trigger_regs.tmatch_value_q_reg[31]/QN are impossible given input states; converted to rise toggles. (POW-069)
 Warning: Fall toggles on pin core_i/ex_stage_i/alu_i/alu_div_i/CompInv_SP_reg/QN are impossible given input states; converted to rise toggles. (POW-069)
 Warning: Fall toggles on pin core_i/cs_registers_i/mhpmcounter_q_reg[2][63]/QN are impossible given input states; converted to rise toggles. (POW-069)
 Warning: Fall toggles on pin core_i/cs_registers_i/dcsr_q_reg[step]/QN are impossible given input states; converted to rise toggles. (POW-069)
@@ -54,11 +54,11 @@ Warning: Fall toggles on pin core_i/cs_registers_i/mstatus_q_reg[mpie]/QN are im
 Warning: Fall toggles on pin core_i/ex_stage_i/alu_i/alu_div_i/ResInv_SP_reg/QN are impossible given input states; converted to rise toggles. (POW-069)
 Note - message 'POW-069' limit (10) exceeded. Remainder will be suppressed.
 
-  Cell Internal Power    = 6.58e+08 pW ( 83.0%)
-  Net Switching Power    = 1.35e+08 pW ( 17.0%)
-Total Dynamic Power      = 7.93e+08 pW (100.0%)
+  Cell Internal Power    = 6.58e+08 pW ( 82.5%)
+  Net Switching Power    = 1.40e+08 pW ( 17.5%)
+Total Dynamic Power      = 7.98e+08 pW (100.0%)
 
-Cell Leakage Power       = 4.36e+10 pW
+Cell Leakage Power       = 4.31e+10 pW
 
 
   Attributes
@@ -71,10 +71,10 @@ Power Group         Internal Power        Switching Power          Leakage Power
 io_pad                    0.00e+00               0.00e+00               0.00e+00               0.00e+00    (  0.0%)         
 memory                    0.00e+00               0.00e+00               0.00e+00               0.00e+00    (  0.0%)         
 black_box                 0.00e+00               0.00e+00               0.00e+00               0.00e+00    (  0.0%)         
-clock_network             3.57e+08               5.22e+07               2.44e+08               6.54e+08    (  1.5%)        i
-register                  8.07e+07               1.27e+07               1.29e+10               1.29e+10    ( 29.2%)         
+clock_network             3.57e+08               5.17e+07               2.44e+08               6.53e+08    (  1.5%)        i
+register                  7.74e+07               1.27e+07               1.29e+10               1.29e+10    ( 29.5%)         
 sequential                0.00e+00               0.00e+00               0.00e+00               0.00e+00    (  0.0%)         
-combinational             2.20e+08               7.00e+07               3.05e+10               3.08e+10    ( 69.3%)         
+combinational             2.23e+08               7.54e+07               3.00e+10               3.03e+10    ( 69.0%)         
 -----------------------------------------------------------------------------------------------------------------------------
-Total                     6.58e+08 pW            1.35e+08 pW            4.36e+10 pW            4.44e+10 pW
+Total                     6.58e+08 pW            1.40e+08 pW            4.31e+10 pW            4.39e+10 pW
 1

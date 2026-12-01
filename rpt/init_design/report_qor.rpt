@@ -2,7 +2,7 @@
 Report : qor
 Design : cv32e40p_top
 Version: X-2025.06-SP3
-Date   : Thu Nov 26 16:59:37 2026
+Date   : Tue Dec  1 15:59:25 2026
 ****************************************
 
 
@@ -11,7 +11,7 @@ Timing Path Group  '**in2reg_default**'
 ----------------------------------------
 Levels of Logic:                     14
 Critical Path Length:              2.81
-Critical Path Slack:               2.16
+Critical Path Slack:               2.15
 Critical Path Clk Period:          5.00
 Total Negative Slack:              0.00
 No. of Violating Paths:               0
@@ -23,9 +23,9 @@ No. of Hold Violations:               0
 Scenario           'ff_scenario'
 Timing Path Group  '**reg2out_default**'
 ----------------------------------------
-Levels of Logic:                     22
-Critical Path Length:              0.77
-Critical Path Slack:               1.23
+Levels of Logic:                     32
+Critical Path Length:              0.94
+Critical Path Slack:               2.06
 Critical Path Clk Period:          5.00
 Total Negative Slack:              0.00
 No. of Violating Paths:               0
@@ -37,8 +37,8 @@ No. of Hold Violations:               0
 Scenario           'ff_scenario'
 Timing Path Group  '**in2out_default**'
 ----------------------------------------
-Levels of Logic:                     11
-Critical Path Length:              0.92
+Levels of Logic:                      6
+Critical Path Length:              2.67
 Critical Path Slack:               1.08
 Critical Path Clk Period:          5.00
 Total Negative Slack:              0.00
@@ -52,8 +52,8 @@ Scenario           'ff_scenario'
 Timing Path Group  'clk_i'
 ----------------------------------------
 Levels of Logic:                     53
-Critical Path Length:              1.51
-Critical Path Slack:               3.45
+Critical Path Length:              1.54
+Critical Path Slack:               3.42
 Critical Path Clk Period:          5.00
 Total Negative Slack:              0.00
 No. of Violating Paths:               0
@@ -79,9 +79,9 @@ No. of Hold Violations:               0
 Scenario           'tt_scenario'
 Timing Path Group  '**reg2out_default**'
 ----------------------------------------
-Levels of Logic:                     22
-Critical Path Length:              1.29
-Critical Path Slack:               0.71
+Levels of Logic:                     31
+Critical Path Length:              1.59
+Critical Path Slack:               1.41
 Critical Path Clk Period:          5.00
 Total Negative Slack:              0.00
 No. of Violating Paths:               0
@@ -93,9 +93,9 @@ No. of Hold Violations:               0
 Scenario           'tt_scenario'
 Timing Path Group  '**in2out_default**'
 ----------------------------------------
-Levels of Logic:                     11
-Critical Path Length:              1.20
-Critical Path Slack:               0.80
+Levels of Logic:                      6
+Critical Path Length:              2.78
+Critical Path Slack:               0.97
 Critical Path Clk Period:          5.00
 Total Negative Slack:              0.00
 No. of Violating Paths:               0
@@ -107,9 +107,9 @@ No. of Hold Violations:               0
 Scenario           'tt_scenario'
 Timing Path Group  'clk_i'
 ----------------------------------------
-Levels of Logic:                     52
-Critical Path Length:              2.59
-Critical Path Slack:               2.35
+Levels of Logic:                     53
+Critical Path Length:              2.64
+Critical Path Slack:               2.30
 Critical Path Clk Period:          5.00
 Total Negative Slack:              0.00
 No. of Violating Paths:               0
@@ -135,12 +135,12 @@ No. of Hold Violations:               0
 Scenario           'ss_scenario'
 Timing Path Group  '**reg2out_default**'
 ----------------------------------------
-Levels of Logic:                     22
-Critical Path Length:              2.25
-Critical Path Slack:              -0.25
+Levels of Logic:                     31
+Critical Path Length:              2.76
+Critical Path Slack:               0.24
 Critical Path Clk Period:          5.00
-Total Negative Slack:             -5.46
-No. of Violating Paths:              31
+Total Negative Slack:              0.00
+No. of Violating Paths:               0
 Worst Hold Violation:              0.00
 Total Hold Violation:              0.00
 No. of Hold Violations:               0
@@ -149,9 +149,9 @@ No. of Hold Violations:               0
 Scenario           'ss_scenario'
 Timing Path Group  '**in2out_default**'
 ----------------------------------------
-Levels of Logic:                     11
-Critical Path Length:              1.73
-Critical Path Slack:               0.27
+Levels of Logic:                      6
+Critical Path Length:              2.97
+Critical Path Slack:               0.78
 Critical Path Clk Period:          5.00
 Total Negative Slack:              0.00
 No. of Violating Paths:               0
@@ -163,9 +163,9 @@ No. of Hold Violations:               0
 Scenario           'ss_scenario'
 Timing Path Group  'clk_i'
 ----------------------------------------
-Levels of Logic:                     52
-Critical Path Length:              4.49
-Critical Path Slack:               0.40
+Levels of Logic:                     53
+Critical Path Length:              4.59
+Critical Path Slack:               0.30
 Critical Path Clk Period:          5.00
 Total Negative Slack:              0.00
 No. of Violating Paths:               0
@@ -179,11 +179,11 @@ Cell Count
 ----------------------------------------
 Hierarchical Cell Count:              2
 Hierarchical Port Count:            785
-Leaf Cell Count:                  10551
-Buf/Inv Cell Count:                 576
+Leaf Cell Count:                  10553
+Buf/Inv Cell Count:                 567
 Buf Cell Count:                       2
-Inv Cell Count:                     574
-Combinational Cell Count:          8343
+Inv Cell Count:                     565
+Combinational Cell Count:          8345
    Single-bit Isolation Cell Count:                        0
    Multi-bit Isolation Cell Count:                         0
    Isolation Cell Banking Ratio:                           0.00%
@@ -206,27 +206,27 @@ Macro Count:                          0
 
 Area
 ----------------------------------------
-Combinational Area:            25599.93
+Combinational Area:            25557.48
 Noncombinational Area:         20932.82
-Buf/Inv Area:                    910.34
+Buf/Inv Area:                    896.62
 Total Buffer Area:                 4.07
-Total Inverter Area:             906.28
+Total Inverter Area:             892.55
 Macro/Black Box Area:              0.00
 Net Area:                             0
-Net XLength:                  189419.36
-Net YLength:                  198712.53
+Net XLength:                  229914.37
+Net YLength:                  207185.89
 ----------------------------------------
-Cell Area (netlist):                          46532.75
-Cell Area (netlist and physical only):        46532.75
-Net Length:                   388131.89
+Cell Area (netlist):                          46490.31
+Cell Area (netlist and physical only):        46490.31
+Net Length:                   437100.27
 
 
 Design Rules
 ----------------------------------------
-Total Number of Nets:             11680
-Nets with Violations:               691
-Max Trans Violations:                95
-Max Cap Violations:                 691
+Total Number of Nets:             11698
+Nets with Violations:               796
+Max Trans Violations:               118
+Max Cap Violations:                 796
 ----------------------------------------
 
 1
