@@ -1,0 +1,196 @@
+**************************************************
+Report         : unmatched_points
+
+Reference      : r:/WORK/cv32e40p_top
+Implementation : i:/WORK/cv32e40p_top
+Version        : X-2025.06-SP3
+Date           : Wed Dec  2 14:31:06 2026
+**************************************************
+
+78 Unmatched points (1 reference, 77 implementation):
+
+  Ref  DFF        r:/WORK/cv32e40p_top/core_i/if_stage_i/aligner_i/aligner_ready_q_reg
+
+  Impl LATCG      i:/WORK/cv32e40p_top/core_i/clock_gate_cs_registers_i/dcsr_q_reg
+
+  Impl LATCG      i:/WORK/cv32e40p_top/core_i/clock_gate_cs_registers_i/dcsr_q_reg_7
+
+  Impl LATCG      i:/WORK/cv32e40p_top/core_i/clock_gate_cs_registers_i/depc_q_reg
+
+  Impl LATCG      i:/WORK/cv32e40p_top/core_i/clock_gate_cs_registers_i/dscratch0_q_reg
+
+  Impl LATCG      i:/WORK/cv32e40p_top/core_i/clock_gate_cs_registers_i/dscratch1_q_reg
+
+  Impl LATCG      i:/WORK/cv32e40p_top/core_i/clock_gate_cs_registers_i/gen_trigger_regs.tmatch_value_q_reg
+
+  Impl LATCG      i:/WORK/cv32e40p_top/core_i/clock_gate_cs_registers_i/mcause_q_reg
+
+  Impl LATCG      i:/WORK/cv32e40p_top/core_i/clock_gate_cs_registers_i/mcountinhibit_q_reg
+
+  Impl LATCG      i:/WORK/cv32e40p_top/core_i/clock_gate_cs_registers_i/mepc_q_reg
+
+  Impl LATCG      i:/WORK/cv32e40p_top/core_i/clock_gate_cs_registers_i/mhpmcounter_q_reg
+
+  Impl LATCG      i:/WORK/cv32e40p_top/core_i/clock_gate_cs_registers_i/mhpmcounter_q_reg_2
+
+  Impl LATCG      i:/WORK/cv32e40p_top/core_i/clock_gate_cs_registers_i/mhpmcounter_q_reg_3
+
+  Impl LATCG      i:/WORK/cv32e40p_top/core_i/clock_gate_cs_registers_i/mhpmcounter_q_reg_4
+
+  Impl LATCG      i:/WORK/cv32e40p_top/core_i/clock_gate_cs_registers_i/mhpmcounter_q_reg_5
+
+  Impl LATCG      i:/WORK/cv32e40p_top/core_i/clock_gate_cs_registers_i/mhpmcounter_q_reg_6
+
+  Impl LATCG      i:/WORK/cv32e40p_top/core_i/clock_gate_cs_registers_i/mhpmevent_q_reg
+
+  Impl LATCG      i:/WORK/cv32e40p_top/core_i/clock_gate_cs_registers_i/mie_q_reg
+
+  Impl LATCG      i:/WORK/cv32e40p_top/core_i/clock_gate_cs_registers_i/mscratch_q_reg
+
+  Impl LATCG      i:/WORK/cv32e40p_top/core_i/clock_gate_cs_registers_i/mtvec_q_reg
+
+  Impl LATCG      i:/WORK/cv32e40p_top/core_i/clock_gate_ex_stage_i/alu_i/alu_div_i/AReg_DP_reg
+
+  Impl LATCG      i:/WORK/cv32e40p_top/core_i/clock_gate_ex_stage_i/alu_i/alu_div_i/BReg_DP_reg
+
+  Impl LATCG      i:/WORK/cv32e40p_top/core_i/clock_gate_ex_stage_i/alu_i/alu_div_i/Cnt_DP_reg
+
+  Impl LATCG      i:/WORK/cv32e40p_top/core_i/clock_gate_ex_stage_i/alu_i/alu_div_i/CompInv_SP_reg
+
+  Impl LATCG      i:/WORK/cv32e40p_top/core_i/clock_gate_ex_stage_i/regfile_waddr_lsu_reg
+
+  Impl LATCG      i:/WORK/cv32e40p_top/core_i/clock_gate_if_stage_i/aligner_i/pc_q_reg
+
+  Impl LATCG      i:/WORK/cv32e40p_top/core_i/clock_gate_if_stage_i/aligner_i/r_instr_h_reg
+
+  Impl LATCG      i:/WORK/cv32e40p_top/core_i/clock_gate_if_stage_i/instr_rdata_id_o_reg
+
+  Impl LATCG      i:/WORK/cv32e40p_top/core_i/clock_gate_if_stage_i/prefetch_buffer_i/fifo_i/mem_q_reg
+
+  Impl LATCG      i:/WORK/cv32e40p_top/core_i/clock_gate_if_stage_i/prefetch_buffer_i/fifo_i/mem_q_reg_1
+
+  Impl LATCG      i:/WORK/cv32e40p_top/core_i/clock_gate_if_stage_i/prefetch_buffer_i/fifo_i/status_cnt_q_reg
+
+  Impl LATCG      i:/WORK/cv32e40p_top/core_i/clock_gate_if_stage_i/prefetch_buffer_i/instruction_obi_i/gen_no_trans_stable.obi_addr_q_reg
+
+  Impl LATCG      i:/WORK/cv32e40p_top/core_i/clock_gate_if_stage_i/prefetch_buffer_i/prefetch_controller_i/trans_addr_q_reg
+
+  Impl LATCG      i:/WORK/cv32e40p_top/core_i/clock_gate_load_store_unit_i/data_type_q_reg
+
+  Impl LATCG      i:/WORK/cv32e40p_top/core_i/clock_gate_load_store_unit_i/rdata_q_reg
+
+  Impl LATCG      i:/WORK/cv32e40p_top/core_i/ex_stage_i/mult_i/clock_gate_mulh_CS_reg
+
+  Impl LATCG      i:/WORK/cv32e40p_top/core_i/id_stage_i/clock_gate_alu_operand_a_ex_o_reg
+
+  Impl LATCG      i:/WORK/cv32e40p_top/core_i/id_stage_i/clock_gate_alu_operand_b_ex_o_reg
+
+  Impl LATCG      i:/WORK/cv32e40p_top/core_i/id_stage_i/clock_gate_alu_operand_c_ex_o_reg
+
+  Impl LATCG      i:/WORK/cv32e40p_top/core_i/id_stage_i/clock_gate_alu_operator_ex_o_reg
+
+  Impl LATCG      i:/WORK/cv32e40p_top/core_i/id_stage_i/clock_gate_csr_op_ex_o_reg
+
+  Impl LATCG      i:/WORK/cv32e40p_top/core_i/id_stage_i/clock_gate_data_misaligned_ex_o_reg
+
+  Impl LATCG      i:/WORK/cv32e40p_top/core_i/id_stage_i/clock_gate_data_type_ex_o_reg
+
+  Impl LATCG      i:/WORK/cv32e40p_top/core_i/id_stage_i/clock_gate_mult_operand_a_ex_o_reg
+
+  Impl LATCG      i:/WORK/cv32e40p_top/core_i/id_stage_i/clock_gate_mult_operand_c_ex_o_reg
+
+  Impl LATCG      i:/WORK/cv32e40p_top/core_i/id_stage_i/clock_gate_regfile_alu_waddr_ex_o_reg
+
+  Impl LATCG      i:/WORK/cv32e40p_top/core_i/id_stage_i/clock_gate_regfile_waddr_ex_o_reg
+
+  Impl LATCG      i:/WORK/cv32e40p_top/core_i/id_stage_i/clock_gate_register_file_i/mem_reg
+
+  Impl LATCG      i:/WORK/cv32e40p_top/core_i/id_stage_i/clock_gate_register_file_i/mem_reg_1
+
+  Impl LATCG      i:/WORK/cv32e40p_top/core_i/id_stage_i/clock_gate_register_file_i/mem_reg_10
+
+  Impl LATCG      i:/WORK/cv32e40p_top/core_i/id_stage_i/clock_gate_register_file_i/mem_reg_11
+
+  Impl LATCG      i:/WORK/cv32e40p_top/core_i/id_stage_i/clock_gate_register_file_i/mem_reg_12
+
+  Impl LATCG      i:/WORK/cv32e40p_top/core_i/id_stage_i/clock_gate_register_file_i/mem_reg_13
+
+  Impl LATCG      i:/WORK/cv32e40p_top/core_i/id_stage_i/clock_gate_register_file_i/mem_reg_14
+
+  Impl LATCG      i:/WORK/cv32e40p_top/core_i/id_stage_i/clock_gate_register_file_i/mem_reg_15
+
+  Impl LATCG      i:/WORK/cv32e40p_top/core_i/id_stage_i/clock_gate_register_file_i/mem_reg_16
+
+  Impl LATCG      i:/WORK/cv32e40p_top/core_i/id_stage_i/clock_gate_register_file_i/mem_reg_17
+
+  Impl LATCG      i:/WORK/cv32e40p_top/core_i/id_stage_i/clock_gate_register_file_i/mem_reg_18
+
+  Impl LATCG      i:/WORK/cv32e40p_top/core_i/id_stage_i/clock_gate_register_file_i/mem_reg_19
+
+  Impl LATCG      i:/WORK/cv32e40p_top/core_i/id_stage_i/clock_gate_register_file_i/mem_reg_2
+
+  Impl LATCG      i:/WORK/cv32e40p_top/core_i/id_stage_i/clock_gate_register_file_i/mem_reg_20
+
+  Impl LATCG      i:/WORK/cv32e40p_top/core_i/id_stage_i/clock_gate_register_file_i/mem_reg_21
+
+  Impl LATCG      i:/WORK/cv32e40p_top/core_i/id_stage_i/clock_gate_register_file_i/mem_reg_22
+
+  Impl LATCG      i:/WORK/cv32e40p_top/core_i/id_stage_i/clock_gate_register_file_i/mem_reg_23
+
+  Impl LATCG      i:/WORK/cv32e40p_top/core_i/id_stage_i/clock_gate_register_file_i/mem_reg_24
+
+  Impl LATCG      i:/WORK/cv32e40p_top/core_i/id_stage_i/clock_gate_register_file_i/mem_reg_25
+
+  Impl LATCG      i:/WORK/cv32e40p_top/core_i/id_stage_i/clock_gate_register_file_i/mem_reg_26
+
+  Impl LATCG      i:/WORK/cv32e40p_top/core_i/id_stage_i/clock_gate_register_file_i/mem_reg_27
+
+  Impl LATCG      i:/WORK/cv32e40p_top/core_i/id_stage_i/clock_gate_register_file_i/mem_reg_28
+
+  Impl LATCG      i:/WORK/cv32e40p_top/core_i/id_stage_i/clock_gate_register_file_i/mem_reg_29
+
+  Impl LATCG      i:/WORK/cv32e40p_top/core_i/id_stage_i/clock_gate_register_file_i/mem_reg_3
+
+  Impl LATCG      i:/WORK/cv32e40p_top/core_i/id_stage_i/clock_gate_register_file_i/mem_reg_30
+
+  Impl LATCG      i:/WORK/cv32e40p_top/core_i/id_stage_i/clock_gate_register_file_i/mem_reg_4
+
+  Impl LATCG      i:/WORK/cv32e40p_top/core_i/id_stage_i/clock_gate_register_file_i/mem_reg_5
+
+  Impl LATCG      i:/WORK/cv32e40p_top/core_i/id_stage_i/clock_gate_register_file_i/mem_reg_6
+
+  Impl LATCG      i:/WORK/cv32e40p_top/core_i/id_stage_i/clock_gate_register_file_i/mem_reg_7
+
+  Impl LATCG      i:/WORK/cv32e40p_top/core_i/id_stage_i/clock_gate_register_file_i/mem_reg_8
+
+  Impl LATCG      i:/WORK/cv32e40p_top/core_i/id_stage_i/clock_gate_register_file_i/mem_reg_9
+
+ [BBNet: multiply-driven net
+  BBox:  black-box
+  BBPin: black-box pin
+  Block: hierarchical block
+  BlPin: hierarchical block pin
+  Cut:   cut-point
+  DFF:   non-constant DFF register
+  DFF0:  constant 0 DFF register
+  DFF1:  constant 1 DFF register
+  DFFX:  constant X DFF register
+  DFF0X: constrained 0X DFF register
+  DFF1X: constrained 1X DFF register
+  LAT:   non-constant latch register
+  LAT0:  constant 0 latch register
+  LAT1:  constant 1 latch register
+  LATX:  constant X latch register
+  LAT0X: constrained 0X latch register
+  LAT1X: constrained 1X latch register
+  LATCG: clock-gating latch register
+  TLA:   transparent latch register
+  TLA0X: transparent constrained 0X latch register
+  TLA1X: transparent constrained 1X latch register
+  Loop:  cycle break point
+  Net:   matchable net
+  Port:  primary (top-level) port
+  Und:   undriven signal cut-point
+  Unk:   unknown signal cut-point]
+
+1

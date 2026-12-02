@@ -1,0 +1,10 @@
+Directory = /home/danielle.figueiredo/backend/tools/fm
+Total     = 3725 GB
+Available = 3082 GB
+Used      = 643 GB (18%)
+
+Directory = /tmp
+Total     = 100 GB
+Available = 83 GB
+Used      = 17 GB (17%)
+

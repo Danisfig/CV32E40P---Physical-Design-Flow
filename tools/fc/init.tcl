@@ -2,7 +2,7 @@
 #Id: initial_design.tcl_2026-10-22_by_DanielleFigueiredo
 #
 # Project: CI Expert/UFCG - Physical Design Track
-# Version: 10_22_2026 0.1s
+# Version: 2.0
 # -----------------------------------------------------------------------------
 
 

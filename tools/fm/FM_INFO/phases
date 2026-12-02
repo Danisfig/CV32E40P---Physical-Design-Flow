@@ -1,0 +1,27 @@
+Phase: set_top - reference
+  Begin   : Wed Dec  2 14:29:41 2026
+  End     : Wed Dec  2 14:29:43 2026
+  Duration: 0.00 hours
+  Memory  : 0.8 -> 0.8 GB (0.8 GB max, 119.5 GB free)
+
+Phase: set_top - implementation
+  Begin   : Wed Dec  2 14:29:55 2026
+  End     : Wed Dec  2 14:29:55 2026
+  Duration: 0.00 hours
+  Memory  : 0.8 -> 0.8 GB (0.8 GB max, 119.5 GB free)
+
+Phase: match
+  Begin   : Wed Dec  2 14:30:17 2026
+  End     : Wed Dec  2 14:30:40 2026
+  Duration: 0.01 hours
+  Memory  : 0.8 -> 0.9 GB (1.0 GB max, 119.4 GB free)
+
+Phase: verify
+  Begin   : Wed Dec  2 14:31:06 2026
+  End     : Wed Dec  2 14:31:34 2026
+  Duration: 0.01 hours
+  Memory  : 0.9 -> 0.9 GB (1.0 GB max, 119.4 GB free)
+  Status  : Verification SUCCEEDED
+  Status  : 0F/0A/2243P/0U
+  Status  : 100.00% passed
+

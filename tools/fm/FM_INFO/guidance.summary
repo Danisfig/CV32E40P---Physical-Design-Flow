@@ -1,0 +1,23 @@
+                                         Status
+Command                 Accepted   Rejected    Pending Unprocessed     Total
+----------------------------------------------------------------------------
+architecture_netlist:          5          0          0          0          5
+boundary            :          5          0          0          0          5
+boundary_netlist    :          5          0          0          0          5
+breakpoint          :          0          0          0          2          2
+change_names        :          6          0          0          0          6
+constant            :         10          0          0          0         10
+datapath            :          5          0          0          0          5
+environment         :         15          0          0          0         15
+eqop                :          2          0          0          0          2
+file_info           :         32          0          0          0         32
+hier_map            :         24          0          0          0         24
+instance_map        :          2          0          0          0          2
+inv_push            :        139          0          0          0        139
+mark                :         51          0          0          0         51
+merge               :          7          0          0          0          7
+reg_constant        :        270          0          0          0        270
+replace             :         59          0          0          0         59
+ungroup             :         75          0          0          0         75
+----------------------------------------------------------------------------
+Total               :        712          0          0          2        714

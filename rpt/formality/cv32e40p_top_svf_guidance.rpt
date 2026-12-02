@@ -1,0 +1,44 @@
+**************************************************
+Report         : guidance
+                 -summary 
+
+Reference      : r:/WORK/cv32e40p_top
+Implementation : i:/WORK/cv32e40p_top
+Version        : X-2025.06-SP3
+Date           : Wed Dec  2 14:30:08 2026
+**************************************************
+
+***************************** Guidance Summary *****************************
+                                         Status
+Command                 Accepted   Rejected    Pending Unprocessed     Total
+----------------------------------------------------------------------------
+architecture_netlist:          0          0          0          5          5
+boundary            :          0          0          0          5          5
+boundary_netlist    :          0          0          0          5          5
+breakpoint          :          0          0          0          2          2
+change_names        :          0          0          0          6          6
+constant            :          0          0          0         10         10
+datapath            :          0          0          0          5          5
+environment         :          2          0          0         13         15
+eqop                :          0          0          0          2          2
+file_info           :         30          0          0          2         32
+hier_map            :         24          0          0          0         24
+instance_map        :          0          0          0          2          2
+inv_push            :          0          0          0        139        139
+mark                :          0          0          0         51         51
+merge               :          0          0          0          7          7
+reg_constant        :          0          0          0        270        270
+replace             :          0          0          0         59         59
+ungroup             :          0          0          0         75         75
+----------------------------------------------------------------------------
+Total               :         56          0          0        658        714
+
+Note: If verification succeeds you can safely ignore unaccepted guidance commands.
+
+SVF files read:
+      /home/danielle.figueiredo/backend/outputs/cv32e40p_top.svf
+
+SVF files produced:
+  /home/danielle.figueiredo/backend/tools/fm/formality_svf/
+    svf.txt
+1
